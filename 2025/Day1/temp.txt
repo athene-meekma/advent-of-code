@@ -1,0 +1,12697 @@
+50+29 = 79
+solution mod 0
+
+79+41 = 120
+solution mod 1
+
+20+8 = 28
+solution mod 0
+
+28+50 = 78
+solution mod 0
+
+78-27 = 51
+solution mod 0
+
+51+40 = 91
+solution mod 0
+
+91+31 = 122
+solution mod 1
+
+22+30 = 52
+solution mod 0
+
+52-20 = 32
+solution mod 0
+
+32+20 = 52
+solution mod 0
+
+52+20 = 72
+solution mod 0
+
+72+50 = 122
+solution mod 1
+
+22+22 = 44
+solution mod 0
+
+44-6 = 38
+solution mod 0
+
+38-21 = 17
+solution mod 0
+
+17+15 = 32
+solution mod 0
+
+32-30 = 2
+solution mod 0
+
+2+7 = 9
+solution mod 0
+
+9-4 = 5
+solution mod 0
+
+5+32 = 37
+solution mod 0
+
+37+22 = 59
+solution mod 0
+
+59+20 = 79
+solution mod 0
+
+79-33 = 46
+solution mod 0
+
+46-9 = 37
+solution mod 0
+
+37-8 = 29
+solution mod 0
+
+29-47 = -18
+solution mod 1
+
+82+14 = 96
+solution mod 0
+
+96-27 = 69
+solution mod 0
+
+69-20 = 49
+solution mod 0
+
+49+5 = 54
+solution mod 0
+
+54+30 = 84
+solution mod 0
+
+84-47 = 37
+solution mod 0
+
+37+6 = 43
+solution mod 0
+
+43+21 = 64
+solution mod 0
+
+64+30 = 94
+solution mod 0
+
+94-10 = 84
+solution mod 0
+
+84-20 = 64
+solution mod 0
+
+64-6 = 58
+solution mod 0
+
+58-45 = 13
+solution mod 0
+
+13-18 = -5
+solution mod 1
+
+95+47 = 142
+solution mod 1
+
+42-49 = -7
+solution mod 1
+
+93+7 = 100
+solution mod 1
+
+0-16 = -16
+solution mod 0
+
+84+21 = 105
+solution mod 1
+
+5+44 = 49
+solution mod 0
+
+49+45 = 94
+solution mod 0
+
+94+29 = 123
+solution mod 1
+
+23+26 = 49
+solution mod 0
+
+49-68 = -19
+solution mod 1
+
+81-72 = 9
+solution mod 0
+
+9+91 = 100
+solution mod 1
+
+0+63 = 63
+solution mod 0
+
+63+29 = 92
+solution mod 0
+
+92+22 = 114
+solution mod 1
+
+14+86 = 100
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31-31 = 0
+solution mod 1
+
+0+4 = 4
+solution mod 0
+
+4-42 = -38
+solution mod 1
+
+62-7 = 55
+solution mod 0
+
+55-77 = -22
+solution mod 1
+
+78-39 = 39
+solution mod 0
+
+39+61 = 100
+solution mod 1
+
+0-22 = -22
+solution mod 0
+
+78-8 = 70
+solution mod 0
+
+70-17 = 53
+solution mod 0
+
+53-38 = 15
+solution mod 0
+
+15-97 = -82
+solution mod 1
+
+18+82 = 100
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-51 = -49
+solution mod 1
+
+51-51 = 0
+solution mod 1
+
+0-25 = -25
+solution mod 0
+
+75-75 = 0
+solution mod 1
+
+0-20 = -20
+solution mod 0
+
+80+20 = 100
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61-14 = 47
+solution mod 0
+
+47-11 = 36
+solution mod 0
+
+36-70 = -34
+solution mod 1
+
+66+94 = 160
+solution mod 1
+
+60-58 = 2
+solution mod 0
+
+2-95 = -93
+solution mod 1
+
+7-48 = -41
+solution mod 1
+
+59-94 = -35
+solution mod 1
+
+65-76 = -11
+solution mod 1
+
+89+95 = 184
+solution mod 1
+
+84+69 = 153
+solution mod 1
+
+53-76 = -23
+solution mod 1
+
+77-50 = 27
+solution mod 0
+
+27+1 = 28
+solution mod 0
+
+28-28 = 0
+solution mod 1
+
+0+62 = 62
+solution mod 0
+
+62-62 = 0
+solution mod 1
+
+0-22 = -22
+solution mod 0
+
+78+22 = 100
+solution mod 1
+
+0+28 = 28
+solution mod 0
+
+28-93 = -65
+solution mod 1
+
+35+83 = 118
+solution mod 1
+
+18-18 = 0
+solution mod 1
+
+0-652 = -652
+solution mod 6
+
+48+7 = 55
+solution mod 0
+
+55-888 = -833
+solution mod 9
+
+67-763 = -696
+solution mod 7
+
+4-24 = -20
+solution mod 1
+
+80-89 = -9
+solution mod 1
+
+91+443 = 534
+solution mod 5
+
+34-34 = 0
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16+11 = 27
+solution mod 0
+
+27+68 = 95
+solution mod 0
+
+95-95 = 0
+solution mod 1
+
+0-80 = -80
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+74 = 74
+solution mod 0
+
+74+26 = 100
+solution mod 1
+
+0+72 = 72
+solution mod 0
+
+72+61 = 133
+solution mod 1
+
+33+106 = 139
+solution mod 1
+
+39+19 = 58
+solution mod 0
+
+58-58 = 0
+solution mod 1
+
+0+74 = 74
+solution mod 0
+
+74+63 = 137
+solution mod 1
+
+37+759 = 796
+solution mod 7
+
+96+304 = 400
+solution mod 4
+
+0-62 = -62
+solution mod 0
+
+38-438 = -400
+solution mod 5
+
+0+8 = 8
+solution mod 0
+
+8+91 = 99
+solution mod 0
+
+99+692 = 791
+solution mod 7
+
+91-59 = 32
+solution mod 0
+
+32-41 = -9
+solution mod 1
+
+91-49 = 42
+solution mod 0
+
+42+84 = 126
+solution mod 1
+
+26+99 = 125
+solution mod 1
+
+25-1 = 24
+solution mod 0
+
+24-24 = 0
+solution mod 1
+
+0+35 = 35
+solution mod 0
+
+35+37 = 72
+solution mod 0
+
+72+28 = 100
+solution mod 1
+
+0-34 = -34
+solution mod 0
+
+66+70 = 136
+solution mod 1
+
+36+64 = 100
+solution mod 1
+
+0+50 = 50
+solution mod 0
+
+50+450 = 500
+solution mod 5
+
+0+1 = 1
+solution mod 0
+
+1+499 = 500
+solution mod 5
+
+0+39 = 39
+solution mod 0
+
+39+61 = 100
+solution mod 1
+
+0-96 = -96
+solution mod 0
+
+4+333 = 337
+solution mod 3
+
+37-37 = 0
+solution mod 1
+
+0+106 = 106
+solution mod 1
+
+6-76 = -70
+solution mod 1
+
+30+14 = 44
+solution mod 0
+
+44+84 = 128
+solution mod 1
+
+28-30 = -2
+solution mod 1
+
+98-98 = 0
+solution mod 1
+
+0+77 = 77
+solution mod 0
+
+77+16 = 93
+solution mod 0
+
+93-93 = 0
+solution mod 1
+
+0-36 = -36
+solution mod 0
+
+64+36 = 100
+solution mod 1
+
+0-63 = -63
+solution mod 0
+
+37-13 = 24
+solution mod 0
+
+24-532 = -508
+solution mod 6
+
+92-992 = -900
+solution mod 10
+
+0+98 = 98
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0+33 = 33
+solution mod 0
+
+33-96 = -63
+solution mod 1
+
+37-37 = 0
+solution mod 1
+
+0-82 = -82
+solution mod 0
+
+18+20 = 38
+solution mod 0
+
+38-57 = -19
+solution mod 1
+
+81+302 = 383
+solution mod 3
+
+83-483 = -400
+solution mod 5
+
+0+49 = 49
+solution mod 0
+
+49-426 = -377
+solution mod 4
+
+23-71 = -48
+solution mod 1
+
+52-38 = 14
+solution mod 0
+
+14+71 = 85
+solution mod 0
+
+85-78 = 7
+solution mod 0
+
+7+93 = 100
+solution mod 1
+
+0+56 = 56
+solution mod 0
+
+56+590 = 646
+solution mod 6
+
+46-98 = -52
+solution mod 1
+
+48+42 = 90
+solution mod 0
+
+90-90 = 0
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20-10 = 10
+solution mod 0
+
+10+51 = 61
+solution mod 0
+
+61+28 = 89
+solution mod 0
+
+89-62 = 27
+solution mod 0
+
+27-39 = -12
+solution mod 1
+
+88-26 = 62
+solution mod 0
+
+62-615 = -553
+solution mod 6
+
+47-47 = 0
+solution mod 1
+
+0+67 = 67
+solution mod 0
+
+67+89 = 156
+solution mod 1
+
+56-256 = -200
+solution mod 3
+
+0-65 = -65
+solution mod 0
+
+35-5 = 30
+solution mod 0
+
+30-46 = -16
+solution mod 1
+
+84+21 = 105
+solution mod 1
+
+5-370 = -365
+solution mod 4
+
+35-864 = -829
+solution mod 9
+
+71+29 = 100
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61+11 = 72
+solution mod 0
+
+72-72 = 0
+solution mod 1
+
+0+688 = 688
+solution mod 6
+
+88-88 = 0
+solution mod 1
+
+0+27 = 27
+solution mod 0
+
+27+73 = 100
+solution mod 1
+
+0-88 = -88
+solution mod 0
+
+12-32 = -20
+solution mod 1
+
+80+61 = 141
+solution mod 1
+
+41-92 = -51
+solution mod 1
+
+49-49 = 0
+solution mod 1
+
+0-328 = -328
+solution mod 3
+
+72-77 = -5
+solution mod 1
+
+95-53 = 42
+solution mod 0
+
+42+458 = 500
+solution mod 5
+
+0+35 = 35
+solution mod 0
+
+35-814 = -779
+solution mod 8
+
+21-21 = 0
+solution mod 1
+
+0+467 = 467
+solution mod 4
+
+67+95 = 162
+solution mod 1
+
+62+38 = 100
+solution mod 1
+
+0+323 = 323
+solution mod 3
+
+23-574 = -551
+solution mod 6
+
+49+51 = 100
+solution mod 1
+
+0+28 = 28
+solution mod 0
+
+28-58 = -30
+solution mod 1
+
+70-91 = -21
+solution mod 1
+
+79+24 = 103
+solution mod 1
+
+3-989 = -986
+solution mod 10
+
+14+86 = 100
+solution mod 1
+
+0-35 = -35
+solution mod 0
+
+65-61 = 4
+solution mod 0
+
+4+96 = 100
+solution mod 1
+
+0-22 = -22
+solution mod 0
+
+78+89 = 167
+solution mod 1
+
+67+55 = 122
+solution mod 1
+
+22-59 = -37
+solution mod 1
+
+63-61 = 2
+solution mod 0
+
+2-2 = 0
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+37 = 133
+solution mod 1
+
+33+67 = 100
+solution mod 1
+
+0+29 = 29
+solution mod 0
+
+29-1 = 28
+solution mod 0
+
+28-950 = -922
+solution mod 10
+
+78-14 = 64
+solution mod 0
+
+64-92 = -28
+solution mod 1
+
+72-1 = 71
+solution mod 0
+
+71-32 = 39
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0+80 = 80
+solution mod 0
+
+80+5 = 85
+solution mod 0
+
+85-2 = 83
+solution mod 0
+
+83-438 = -355
+solution mod 4
+
+45+38 = 83
+solution mod 0
+
+83-83 = 0
+solution mod 1
+
+0-444 = -444
+solution mod 4
+
+56+99 = 155
+solution mod 1
+
+55-55 = 0
+solution mod 1
+
+0+758 = 758
+solution mod 7
+
+58+50 = 108
+solution mod 1
+
+8+89 = 97
+solution mod 0
+
+97-986 = -889
+solution mod 9
+
+11+89 = 100
+solution mod 1
+
+0-84 = -84
+solution mod 0
+
+16+853 = 869
+solution mod 8
+
+69+31 = 100
+solution mod 1
+
+0-53 = -53
+solution mod 0
+
+47-33 = 14
+solution mod 0
+
+14-51 = -37
+solution mod 1
+
+63-66 = -3
+solution mod 1
+
+97-29 = 68
+solution mod 0
+
+68-768 = -700
+solution mod 8
+
+0-185 = -185
+solution mod 1
+
+15-292 = -277
+solution mod 3
+
+23+77 = 100
+solution mod 1
+
+0-932 = -932
+solution mod 9
+
+68-85 = -17
+solution mod 1
+
+83-46 = 37
+solution mod 0
+
+37+63 = 100
+solution mod 1
+
+0-973 = -973
+solution mod 9
+
+27+73 = 100
+solution mod 1
+
+0-86 = -86
+solution mod 0
+
+14+6 = 20
+solution mod 0
+
+20+352 = 372
+solution mod 3
+
+72+28 = 100
+solution mod 1
+
+0-35 = -35
+solution mod 0
+
+65-65 = 0
+solution mod 1
+
+0+97 = 97
+solution mod 0
+
+97-97 = 0
+solution mod 1
+
+0+60 = 60
+solution mod 0
+
+60+55 = 115
+solution mod 1
+
+15+532 = 547
+solution mod 5
+
+47+53 = 100
+solution mod 1
+
+0+407 = 407
+solution mod 4
+
+7-8 = -1
+solution mod 1
+
+99-999 = -900
+solution mod 10
+
+0-58 = -58
+solution mod 0
+
+42-42 = 0
+solution mod 1
+
+0+5 = 5
+solution mod 0
+
+5+571 = 576
+solution mod 5
+
+76+430 = 506
+solution mod 5
+
+6+60 = 66
+solution mod 0
+
+66-91 = -25
+solution mod 1
+
+75+25 = 100
+solution mod 1
+
+0-52 = -52
+solution mod 0
+
+48+252 = 300
+solution mod 3
+
+0+66 = 66
+solution mod 0
+
+66+34 = 100
+solution mod 1
+
+0+13 = 13
+solution mod 0
+
+13+19 = 32
+solution mod 0
+
+32-432 = -400
+solution mod 5
+
+0-896 = -896
+solution mod 8
+
+4-3 = 1
+solution mod 0
+
+1+99 = 100
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71+85 = 156
+solution mod 1
+
+56-56 = 0
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87+483 = 570
+solution mod 5
+
+70-970 = -900
+solution mod 10
+
+0-97 = -97
+solution mod 0
+
+3+30 = 33
+solution mod 0
+
+33+678 = 711
+solution mod 7
+
+11+61 = 72
+solution mod 0
+
+72-72 = 0
+solution mod 1
+
+0-308 = -308
+solution mod 3
+
+92+19 = 111
+solution mod 1
+
+11+95 = 106
+solution mod 1
+
+6+710 = 716
+solution mod 7
+
+16-16 = 0
+solution mod 1
+
+0-949 = -949
+solution mod 9
+
+51-51 = 0
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82-94 = -12
+solution mod 1
+
+88+82 = 170
+solution mod 1
+
+70+30 = 100
+solution mod 1
+
+0+91 = 91
+solution mod 0
+
+91-4 = 87
+solution mod 0
+
+87+91 = 178
+solution mod 1
+
+78+55 = 133
+solution mod 1
+
+33+267 = 300
+solution mod 3
+
+0+82 = 82
+solution mod 0
+
+82+915 = 997
+solution mod 9
+
+97-97 = 0
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61-683 = -622
+solution mod 7
+
+78-16 = 62
+solution mod 0
+
+62-19 = 43
+solution mod 0
+
+43+57 = 100
+solution mod 1
+
+0+521 = 521
+solution mod 5
+
+21+79 = 100
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+94 = 190
+solution mod 1
+
+90+10 = 100
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2-56 = -54
+solution mod 1
+
+46-85 = -39
+solution mod 1
+
+61-49 = 12
+solution mod 0
+
+12-121 = -109
+solution mod 2
+
+91+9 = 100
+solution mod 1
+
+0+37 = 37
+solution mod 0
+
+37-9 = 28
+solution mod 0
+
+28-78 = -50
+solution mod 1
+
+50-350 = -300
+solution mod 4
+
+0+52 = 52
+solution mod 0
+
+52-66 = -14
+solution mod 1
+
+86-960 = -874
+solution mod 9
+
+26+57 = 83
+solution mod 0
+
+83+17 = 100
+solution mod 1
+
+0-514 = -514
+solution mod 5
+
+86-20 = 66
+solution mod 0
+
+66+45 = 111
+solution mod 1
+
+11+50 = 61
+solution mod 0
+
+61-668 = -607
+solution mod 7
+
+93-86 = 7
+solution mod 0
+
+7-86 = -79
+solution mod 1
+
+21+95 = 116
+solution mod 1
+
+16-54 = -38
+solution mod 1
+
+62-62 = 0
+solution mod 1
+
+0-46 = -46
+solution mod 0
+
+54+47 = 101
+solution mod 1
+
+1-1 = 0
+solution mod 1
+
+0+67 = 67
+solution mod 0
+
+67-67 = 0
+solution mod 1
+
+0-46 = -46
+solution mod 0
+
+54+46 = 100
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2+13 = 15
+solution mod 0
+
+15+67 = 82
+solution mod 0
+
+82-82 = 0
+solution mod 1
+
+0+905 = 905
+solution mod 9
+
+5+49 = 54
+solution mod 0
+
+54+14 = 68
+solution mod 0
+
+68-68 = 0
+solution mod 1
+
+0-454 = -454
+solution mod 4
+
+46-46 = 0
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82+18 = 100
+solution mod 1
+
+0-94 = -94
+solution mod 0
+
+6+6 = 12
+solution mod 0
+
+12-994 = -982
+solution mod 10
+
+18+82 = 100
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61-64 = -3
+solution mod 1
+
+97-897 = -800
+solution mod 9
+
+0-135 = -135
+solution mod 1
+
+65+35 = 100
+solution mod 1
+
+0-33 = -33
+solution mod 0
+
+67+36 = 103
+solution mod 1
+
+3-3 = 0
+solution mod 1
+
+0+85 = 85
+solution mod 0
+
+85+58 = 143
+solution mod 1
+
+43+97 = 140
+solution mod 1
+
+40+72 = 112
+solution mod 1
+
+12+83 = 95
+solution mod 0
+
+95-446 = -351
+solution mod 4
+
+49+51 = 100
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+30 = 126
+solution mod 1
+
+26+18 = 44
+solution mod 0
+
+44-44 = 0
+solution mod 1
+
+0+52 = 52
+solution mod 0
+
+52+48 = 100
+solution mod 1
+
+0+37 = 37
+solution mod 0
+
+37-23 = 14
+solution mod 0
+
+14-32 = -18
+solution mod 1
+
+82-50 = 32
+solution mod 0
+
+32+10 = 42
+solution mod 0
+
+42+858 = 900
+solution mod 9
+
+0+30 = 30
+solution mod 0
+
+30-65 = -35
+solution mod 1
+
+65-308 = -243
+solution mod 3
+
+57-80 = -23
+solution mod 1
+
+77+3 = 80
+solution mod 0
+
+80+81 = 161
+solution mod 1
+
+61-61 = 0
+solution mod 1
+
+0+11 = 11
+solution mod 0
+
+11+89 = 100
+solution mod 1
+
+0+13 = 13
+solution mod 0
+
+13+87 = 100
+solution mod 1
+
+0+26 = 26
+solution mod 0
+
+26-65 = -39
+solution mod 1
+
+61-23 = 38
+solution mod 0
+
+38-38 = 0
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47+16 = 63
+solution mod 0
+
+63-44 = 19
+solution mod 0
+
+19+3 = 22
+solution mod 0
+
+22-66 = -44
+solution mod 1
+
+56-70 = -14
+solution mod 1
+
+86-28 = 58
+solution mod 0
+
+58-94 = -36
+solution mod 1
+
+64+37 = 101
+solution mod 1
+
+1+99 = 100
+solution mod 1
+
+0-37 = -37
+solution mod 0
+
+63+883 = 946
+solution mod 9
+
+46-23 = 23
+solution mod 0
+
+23-80 = -57
+solution mod 1
+
+43-82 = -39
+solution mod 1
+
+61+72 = 133
+solution mod 1
+
+33+740 = 773
+solution mod 7
+
+73-96 = -23
+solution mod 1
+
+77-77 = 0
+solution mod 1
+
+0-728 = -728
+solution mod 7
+
+72+11 = 83
+solution mod 0
+
+83-17 = 66
+solution mod 0
+
+66-25 = 41
+solution mod 0
+
+41+16 = 57
+solution mod 0
+
+57-83 = -26
+solution mod 1
+
+74+98 = 172
+solution mod 1
+
+72-57 = 15
+solution mod 0
+
+15-15 = 0
+solution mod 1
+
+0+556 = 556
+solution mod 5
+
+56+1 = 57
+solution mod 0
+
+57+57 = 114
+solution mod 1
+
+14+86 = 100
+solution mod 1
+
+0-59 = -59
+solution mod 0
+
+41-78 = -37
+solution mod 1
+
+63+753 = 816
+solution mod 8
+
+16+81 = 97
+solution mod 0
+
+97-75 = 22
+solution mod 0
+
+22+46 = 68
+solution mod 0
+
+68+1 = 69
+solution mod 0
+
+69-54 = 15
+solution mod 0
+
+15-51 = -36
+solution mod 1
+
+64+82 = 146
+solution mod 1
+
+46+454 = 500
+solution mod 5
+
+0-97 = -97
+solution mod 0
+
+3+91 = 94
+solution mod 0
+
+94-649 = -555
+solution mod 6
+
+45+55 = 100
+solution mod 1
+
+0+85 = 85
+solution mod 0
+
+85+899 = 984
+solution mod 9
+
+84+13 = 97
+solution mod 0
+
+97+6 = 103
+solution mod 1
+
+3-903 = -900
+solution mod 10
+
+0-894 = -894
+solution mod 8
+
+6+97 = 103
+solution mod 1
+
+3-3 = 0
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82+76 = 158
+solution mod 1
+
+58-58 = 0
+solution mod 1
+
+0+87 = 87
+solution mod 0
+
+87-53 = 34
+solution mod 0
+
+34-34 = 0
+solution mod 1
+
+0-945 = -945
+solution mod 9
+
+55+875 = 930
+solution mod 9
+
+30-83 = -53
+solution mod 1
+
+47-47 = 0
+solution mod 1
+
+0+51 = 51
+solution mod 0
+
+51+47 = 98
+solution mod 0
+
+98+2 = 100
+solution mod 1
+
+0-334 = -334
+solution mod 3
+
+66-716 = -650
+solution mod 7
+
+50-50 = 0
+solution mod 1
+
+0-30 = -30
+solution mod 0
+
+70-970 = -900
+solution mod 10
+
+0-95 = -95
+solution mod 0
+
+5-5 = 0
+solution mod 1
+
+0+219 = 219
+solution mod 2
+
+19+39 = 58
+solution mod 0
+
+58-58 = 0
+solution mod 1
+
+0+81 = 81
+solution mod 0
+
+81-81 = 0
+solution mod 1
+
+0-49 = -49
+solution mod 0
+
+51-51 = 0
+solution mod 1
+
+0-46 = -46
+solution mod 0
+
+54+550 = 604
+solution mod 6
+
+4-4 = 0
+solution mod 1
+
+0+49 = 49
+solution mod 0
+
+49-29 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+62 = 62
+solution mod 0
+
+62+74 = 136
+solution mod 1
+
+36+64 = 100
+solution mod 1
+
+0-4 = -4
+solution mod 0
+
+96+87 = 183
+solution mod 1
+
+83-27 = 56
+solution mod 0
+
+56+17 = 73
+solution mod 0
+
+73+511 = 584
+solution mod 5
+
+84+282 = 366
+solution mod 3
+
+66+2 = 68
+solution mod 0
+
+68+5 = 73
+solution mod 0
+
+73-39 = 34
+solution mod 0
+
+34-560 = -526
+solution mod 6
+
+74-3 = 71
+solution mod 0
+
+71+629 = 700
+solution mod 7
+
+0-887 = -887
+solution mod 8
+
+13-13 = 0
+solution mod 1
+
+0-31 = -31
+solution mod 0
+
+69+31 = 100
+solution mod 1
+
+0+532 = 532
+solution mod 5
+
+32+44 = 76
+solution mod 0
+
+76-413 = -337
+solution mod 4
+
+63-74 = -11
+solution mod 1
+
+89-95 = -6
+solution mod 1
+
+94+6 = 100
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2+91 = 93
+solution mod 0
+
+93+81 = 174
+solution mod 1
+
+74-96 = -22
+solution mod 1
+
+78+22 = 100
+solution mod 1
+
+0-1 = -1
+solution mod 0
+
+99-33 = 66
+solution mod 0
+
+66-24 = 42
+solution mod 0
+
+42+58 = 100
+solution mod 1
+
+0-81 = -81
+solution mod 0
+
+19+381 = 400
+solution mod 4
+
+0+10 = 10
+solution mod 0
+
+10+37 = 47
+solution mod 0
+
+47-47 = 0
+solution mod 1
+
+0-24 = -24
+solution mod 0
+
+76-176 = -100
+solution mod 1
+
+0-28 = -28
+solution mod 0
+
+72+53 = 125
+solution mod 1
+
+25-441 = -416
+solution mod 5
+
+84+21 = 105
+solution mod 1
+
+5+45 = 50
+solution mod 0
+
+50-32 = 18
+solution mod 0
+
+18-58 = -40
+solution mod 1
+
+60+42 = 102
+solution mod 1
+
+2+472 = 474
+solution mod 4
+
+74-431 = -357
+solution mod 4
+
+43+38 = 81
+solution mod 0
+
+81+51 = 132
+solution mod 1
+
+32+12 = 44
+solution mod 0
+
+44-63 = -19
+solution mod 1
+
+81+19 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44+28 = 72
+solution mod 0
+
+72-15 = 57
+solution mod 0
+
+57-254 = -197
+solution mod 2
+
+3-597 = -594
+solution mod 6
+
+6+87 = 93
+solution mod 0
+
+93+481 = 574
+solution mod 5
+
+74+76 = 150
+solution mod 1
+
+50+35 = 85
+solution mod 0
+
+85+88 = 173
+solution mod 1
+
+73-10 = 63
+solution mod 0
+
+63-33 = 30
+solution mod 0
+
+30-30 = 0
+solution mod 1
+
+0+156 = 156
+solution mod 1
+
+56-56 = 0
+solution mod 1
+
+0-25 = -25
+solution mod 0
+
+75+91 = 166
+solution mod 1
+
+66+605 = 671
+solution mod 6
+
+71-671 = -600
+solution mod 7
+
+0-66 = -66
+solution mod 0
+
+34-93 = -59
+solution mod 1
+
+41-37 = 4
+solution mod 0
+
+4+96 = 100
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68+11 = 79
+solution mod 0
+
+79-21 = 58
+solution mod 0
+
+58+22 = 80
+solution mod 0
+
+80+26 = 106
+solution mod 1
+
+6+594 = 600
+solution mod 6
+
+0-61 = -61
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76-90 = -14
+solution mod 1
+
+86+93 = 179
+solution mod 1
+
+79+16 = 95
+solution mod 0
+
+95+91 = 186
+solution mod 1
+
+86+20 = 106
+solution mod 1
+
+6-54 = -48
+solution mod 1
+
+52+59 = 111
+solution mod 1
+
+11-833 = -822
+solution mod 9
+
+78+89 = 167
+solution mod 1
+
+67+33 = 100
+solution mod 1
+
+0+78 = 78
+solution mod 0
+
+78-78 = 0
+solution mod 1
+
+0+92 = 92
+solution mod 0
+
+92+36 = 128
+solution mod 1
+
+28+72 = 100
+solution mod 1
+
+0-95 = -95
+solution mod 0
+
+5-20 = -15
+solution mod 1
+
+85-165 = -80
+solution mod 1
+
+20-65 = -45
+solution mod 1
+
+55-50 = 5
+solution mod 0
+
+5+195 = 200
+solution mod 2
+
+0-674 = -674
+solution mod 6
+
+26-10 = 16
+solution mod 0
+
+16-99 = -83
+solution mod 1
+
+17+98 = 115
+solution mod 1
+
+15+46 = 61
+solution mod 0
+
+61-32 = 29
+solution mod 0
+
+29+377 = 406
+solution mod 4
+
+6+194 = 200
+solution mod 2
+
+0+99 = 99
+solution mod 0
+
+99-27 = 72
+solution mod 0
+
+72-872 = -800
+solution mod 9
+
+0+26 = 26
+solution mod 0
+
+26+74 = 100
+solution mod 1
+
+0+580 = 580
+solution mod 5
+
+80-7 = 73
+solution mod 0
+
+73+48 = 121
+solution mod 1
+
+21+79 = 100
+solution mod 1
+
+0+10 = 10
+solution mod 0
+
+10-981 = -971
+solution mod 10
+
+29+29 = 58
+solution mod 0
+
+58+42 = 100
+solution mod 1
+
+0+32 = 32
+solution mod 0
+
+32-32 = 0
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+59 = 79
+solution mod 0
+
+79+21 = 100
+solution mod 1
+
+0-62 = -62
+solution mod 0
+
+38-87 = -49
+solution mod 1
+
+51-851 = -800
+solution mod 9
+
+0+15 = 15
+solution mod 0
+
+15-79 = -64
+solution mod 1
+
+36+64 = 100
+solution mod 1
+
+0-80 = -80
+solution mod 0
+
+20+96 = 116
+solution mod 1
+
+16-16 = 0
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44+19 = 63
+solution mod 0
+
+63-373 = -310
+solution mod 4
+
+90-90 = 0
+solution mod 1
+
+0-886 = -886
+solution mod 8
+
+14-88 = -74
+solution mod 1
+
+26-26 = 0
+solution mod 1
+
+0+7 = 7
+solution mod 0
+
+7-85 = -78
+solution mod 1
+
+22-12 = 10
+solution mod 0
+
+10-87 = -77
+solution mod 1
+
+23+77 = 100
+solution mod 1
+
+0+97 = 97
+solution mod 0
+
+97-8 = 89
+solution mod 0
+
+89-589 = -500
+solution mod 6
+
+0+57 = 57
+solution mod 0
+
+57+1 = 58
+solution mod 0
+
+58-58 = 0
+solution mod 1
+
+0-62 = -62
+solution mod 0
+
+38+18 = 56
+solution mod 0
+
+56+77 = 133
+solution mod 1
+
+33+94 = 127
+solution mod 1
+
+27+73 = 100
+solution mod 1
+
+0+862 = 862
+solution mod 8
+
+62-62 = 0
+solution mod 1
+
+0-71 = -71
+solution mod 0
+
+29+71 = 100
+solution mod 1
+
+0-3 = -3
+solution mod 0
+
+97+46 = 143
+solution mod 1
+
+43-60 = -17
+solution mod 1
+
+83-32 = 51
+solution mod 0
+
+51+915 = 966
+solution mod 9
+
+66+91 = 157
+solution mod 1
+
+57-42 = 15
+solution mod 0
+
+15+17 = 32
+solution mod 0
+
+32+9 = 41
+solution mod 0
+
+41+22 = 63
+solution mod 0
+
+63+3 = 66
+solution mod 0
+
+66+63 = 129
+solution mod 1
+
+29-29 = 0
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+58 = 154
+solution mod 1
+
+54+37 = 91
+solution mod 0
+
+91-60 = 31
+solution mod 0
+
+31+297 = 328
+solution mod 3
+
+28+83 = 111
+solution mod 1
+
+11-2 = 9
+solution mod 0
+
+9-73 = -64
+solution mod 1
+
+36-20 = 16
+solution mod 0
+
+16+590 = 606
+solution mod 6
+
+6-15 = -9
+solution mod 1
+
+91+76 = 167
+solution mod 1
+
+67-73 = -6
+solution mod 1
+
+94+66 = 160
+solution mod 1
+
+60+40 = 100
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31+82 = 113
+solution mod 1
+
+13+290 = 303
+solution mod 3
+
+3-23 = -20
+solution mod 1
+
+80-80 = 0
+solution mod 1
+
+0-50 = -50
+solution mod 0
+
+50+250 = 300
+solution mod 3
+
+0-66 = -66
+solution mod 0
+
+34-34 = 0
+solution mod 1
+
+0+213 = 213
+solution mod 2
+
+13+83 = 96
+solution mod 0
+
+96-96 = 0
+solution mod 1
+
+0-339 = -339
+solution mod 3
+
+61-61 = 0
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2-69 = -67
+solution mod 1
+
+33+94 = 127
+solution mod 1
+
+27-27 = 0
+solution mod 1
+
+0-4 = -4
+solution mod 0
+
+96-34 = 62
+solution mod 0
+
+62-76 = -14
+solution mod 1
+
+86+83 = 169
+solution mod 1
+
+69-469 = -400
+solution mod 5
+
+0-618 = -618
+solution mod 6
+
+82+952 = 1034
+solution mod 10
+
+34+17 = 51
+solution mod 0
+
+51+49 = 100
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16+64 = 80
+solution mod 0
+
+80-80 = 0
+solution mod 1
+
+0+65 = 65
+solution mod 0
+
+65+35 = 100
+solution mod 1
+
+0-178 = -178
+solution mod 1
+
+22+36 = 58
+solution mod 0
+
+58-11 = 47
+solution mod 0
+
+47+153 = 200
+solution mod 2
+
+0+64 = 64
+solution mod 0
+
+64-62 = 2
+solution mod 0
+
+2+68 = 70
+solution mod 0
+
+70+24 = 94
+solution mod 0
+
+94-78 = 16
+solution mod 0
+
+16+84 = 100
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47-26 = 21
+solution mod 0
+
+21+102 = 123
+solution mod 1
+
+23-881 = -858
+solution mod 9
+
+42-47 = -5
+solution mod 1
+
+95-95 = 0
+solution mod 1
+
+0+93 = 93
+solution mod 0
+
+93-50 = 43
+solution mod 0
+
+43-643 = -600
+solution mod 7
+
+0-77 = -77
+solution mod 0
+
+23-71 = -48
+solution mod 1
+
+52-48 = 4
+solution mod 0
+
+4-4 = 0
+solution mod 1
+
+0-68 = -68
+solution mod 0
+
+32+41 = 73
+solution mod 0
+
+73-6 = 67
+solution mod 0
+
+67+666 = 733
+solution mod 7
+
+33+67 = 100
+solution mod 1
+
+0+70 = 70
+solution mod 0
+
+70+61 = 131
+solution mod 1
+
+31-53 = -22
+solution mod 1
+
+78-32 = 46
+solution mod 0
+
+46-59 = -13
+solution mod 1
+
+87-87 = 0
+solution mod 1
+
+0-85 = -85
+solution mod 0
+
+15-207 = -192
+solution mod 2
+
+8+92 = 100
+solution mod 1
+
+0-55 = -55
+solution mod 0
+
+45+68 = 113
+solution mod 1
+
+13-58 = -45
+solution mod 1
+
+55+93 = 148
+solution mod 1
+
+48+52 = 100
+solution mod 1
+
+0-824 = -824
+solution mod 8
+
+76+54 = 130
+solution mod 1
+
+30+52 = 82
+solution mod 0
+
+82+18 = 100
+solution mod 1
+
+0-62 = -62
+solution mod 0
+
+38+62 = 100
+solution mod 1
+
+0-35 = -35
+solution mod 0
+
+65-81 = -16
+solution mod 1
+
+84-784 = -700
+solution mod 8
+
+0-296 = -296
+solution mod 2
+
+4-39 = -35
+solution mod 1
+
+65-24 = 41
+solution mod 0
+
+41-41 = 0
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28+97 = 125
+solution mod 1
+
+25+10 = 35
+solution mod 0
+
+35+45 = 80
+solution mod 0
+
+80-96 = -16
+solution mod 1
+
+84+55 = 139
+solution mod 1
+
+39-439 = -400
+solution mod 5
+
+0+98 = 98
+solution mod 0
+
+98-50 = 48
+solution mod 0
+
+48+53 = 101
+solution mod 1
+
+1+65 = 66
+solution mod 0
+
+66-2 = 64
+solution mod 0
+
+64+44 = 108
+solution mod 1
+
+8+96 = 104
+solution mod 1
+
+4+15 = 19
+solution mod 0
+
+19-52 = -33
+solution mod 1
+
+67+91 = 158
+solution mod 1
+
+58+202 = 260
+solution mod 2
+
+60+14 = 74
+solution mod 0
+
+74+26 = 100
+solution mod 1
+
+0+718 = 718
+solution mod 7
+
+18-62 = -44
+solution mod 1
+
+56-79 = -23
+solution mod 1
+
+77+52 = 129
+solution mod 1
+
+29+513 = 542
+solution mod 5
+
+42-42 = 0
+solution mod 1
+
+0+229 = 229
+solution mod 2
+
+29-532 = -503
+solution mod 6
+
+97+50 = 147
+solution mod 1
+
+47-516 = -469
+solution mod 5
+
+31+94 = 125
+solution mod 1
+
+25-88 = -63
+solution mod 1
+
+37+63 = 100
+solution mod 1
+
+0-27 = -27
+solution mod 0
+
+73-106 = -33
+solution mod 1
+
+67+30 = 97
+solution mod 0
+
+97-49 = 48
+solution mod 0
+
+48-48 = 0
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87-54 = 33
+solution mod 0
+
+33-24 = 9
+solution mod 0
+
+9-32 = -23
+solution mod 1
+
+77+23 = 100
+solution mod 1
+
+0-73 = -73
+solution mod 0
+
+27+50 = 77
+solution mod 0
+
+77-77 = 0
+solution mod 1
+
+0-83 = -83
+solution mod 0
+
+17-557 = -540
+solution mod 6
+
+60-43 = 17
+solution mod 0
+
+17-880 = -863
+solution mod 9
+
+37-37 = 0
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2-30 = -28
+solution mod 1
+
+72-27 = 45
+solution mod 0
+
+45-60 = -15
+solution mod 1
+
+85+77 = 162
+solution mod 1
+
+62-20 = 42
+solution mod 0
+
+42+11 = 53
+solution mod 0
+
+53+81 = 134
+solution mod 1
+
+34-39 = -5
+solution mod 1
+
+95+96 = 191
+solution mod 1
+
+91+58 = 149
+solution mod 1
+
+49-29 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16-557 = -541
+solution mod 6
+
+59-59 = 0
+solution mod 1
+
+0+40 = 40
+solution mod 0
+
+40+960 = 1000
+solution mod 10
+
+0+490 = 490
+solution mod 4
+
+90-934 = -844
+solution mod 9
+
+56-23 = 33
+solution mod 0
+
+33+76 = 109
+solution mod 1
+
+9-9 = 0
+solution mod 1
+
+0-74 = -74
+solution mod 0
+
+26+74 = 100
+solution mod 1
+
+0-23 = -23
+solution mod 0
+
+77+757 = 834
+solution mod 8
+
+34+66 = 100
+solution mod 1
+
+0+60 = 60
+solution mod 0
+
+60-25 = 35
+solution mod 0
+
+35+13 = 48
+solution mod 0
+
+48-34 = 14
+solution mod 0
+
+14+66 = 80
+solution mod 0
+
+80-12 = 68
+solution mod 0
+
+68-31 = 37
+solution mod 0
+
+37+63 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44-343 = -299
+solution mod 3
+
+1+92 = 93
+solution mod 0
+
+93-64 = 29
+solution mod 0
+
+29+73 = 102
+solution mod 1
+
+2+176 = 178
+solution mod 1
+
+78+68 = 146
+solution mod 1
+
+46-40 = 6
+solution mod 0
+
+6+164 = 170
+solution mod 1
+
+70-6 = 64
+solution mod 0
+
+64+36 = 100
+solution mod 1
+
+0+88 = 88
+solution mod 0
+
+88+81 = 169
+solution mod 1
+
+69+8 = 77
+solution mod 0
+
+77-28 = 49
+solution mod 0
+
+49+51 = 100
+solution mod 1
+
+0-245 = -245
+solution mod 2
+
+55+97 = 152
+solution mod 1
+
+52+36 = 88
+solution mod 0
+
+88-88 = 0
+solution mod 1
+
+0+72 = 72
+solution mod 0
+
+72-72 = 0
+solution mod 1
+
+0-21 = -21
+solution mod 0
+
+79+14 = 93
+solution mod 0
+
+93+6 = 99
+solution mod 0
+
+99+89 = 188
+solution mod 1
+
+88+18 = 106
+solution mod 1
+
+6-93 = -87
+solution mod 1
+
+13-52 = -39
+solution mod 1
+
+61-54 = 7
+solution mod 0
+
+7+10 = 17
+solution mod 0
+
+17-61 = -44
+solution mod 1
+
+56+544 = 600
+solution mod 6
+
+0+97 = 97
+solution mod 0
+
+97+203 = 300
+solution mod 3
+
+0+91 = 91
+solution mod 0
+
+91+21 = 112
+solution mod 1
+
+12-12 = 0
+solution mod 1
+
+0+168 = 168
+solution mod 1
+
+68+68 = 136
+solution mod 1
+
+36+661 = 697
+solution mod 6
+
+97+69 = 166
+solution mod 1
+
+66-1 = 65
+solution mod 0
+
+65-665 = -600
+solution mod 7
+
+0+338 = 338
+solution mod 3
+
+38-38 = 0
+solution mod 1
+
+0-25 = -25
+solution mod 0
+
+75-944 = -869
+solution mod 9
+
+31-31 = 0
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68-13 = 55
+solution mod 0
+
+55+11 = 66
+solution mod 0
+
+66+528 = 594
+solution mod 5
+
+94+42 = 136
+solution mod 1
+
+36-36 = 0
+solution mod 1
+
+0-304 = -304
+solution mod 3
+
+96+4 = 100
+solution mod 1
+
+0+56 = 56
+solution mod 0
+
+56-65 = -9
+solution mod 1
+
+91+733 = 824
+solution mod 8
+
+24-36 = -12
+solution mod 1
+
+88-57 = 31
+solution mod 0
+
+31-380 = -349
+solution mod 4
+
+51+24 = 75
+solution mod 0
+
+75+2 = 77
+solution mod 0
+
+77+92 = 169
+solution mod 1
+
+69-594 = -525
+solution mod 6
+
+75-57 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0-17 = -17
+solution mod 0
+
+83+46 = 129
+solution mod 1
+
+29-97 = -68
+solution mod 1
+
+32-58 = -26
+solution mod 1
+
+74+94 = 168
+solution mod 1
+
+68+37 = 105
+solution mod 1
+
+5+69 = 74
+solution mod 0
+
+74-19 = 55
+solution mod 0
+
+55+85 = 140
+solution mod 1
+
+40+760 = 800
+solution mod 8
+
+0-49 = -49
+solution mod 0
+
+51+958 = 1009
+solution mod 10
+
+9+60 = 69
+solution mod 0
+
+69-69 = 0
+solution mod 1
+
+0+118 = 118
+solution mod 1
+
+18-49 = -31
+solution mod 1
+
+69+32 = 101
+solution mod 1
+
+1-61 = -60
+solution mod 1
+
+40-67 = -27
+solution mod 1
+
+73-73 = 0
+solution mod 1
+
+0+519 = 519
+solution mod 5
+
+19-19 = 0
+solution mod 1
+
+0+42 = 42
+solution mod 0
+
+42+1 = 43
+solution mod 0
+
+43-64 = -21
+solution mod 1
+
+79+21 = 100
+solution mod 1
+
+0-962 = -962
+solution mod 9
+
+38+66 = 104
+solution mod 1
+
+4+96 = 100
+solution mod 1
+
+0+84 = 84
+solution mod 0
+
+84+16 = 100
+solution mod 1
+
+0+12 = 12
+solution mod 0
+
+12-12 = 0
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2+98 = 100
+solution mod 1
+
+0-81 = -81
+solution mod 0
+
+19-306 = -287
+solution mod 3
+
+13-40 = -27
+solution mod 1
+
+73+27 = 100
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-82 = 0
+solution mod 1
+
+0+4 = 4
+solution mod 0
+
+4+82 = 86
+solution mod 0
+
+86+47 = 133
+solution mod 1
+
+33-98 = -65
+solution mod 1
+
+35-59 = -24
+solution mod 1
+
+76+24 = 100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23+1 = 24
+solution mod 0
+
+24+453 = 477
+solution mod 4
+
+77+37 = 114
+solution mod 1
+
+14+58 = 72
+solution mod 0
+
+72+33 = 105
+solution mod 1
+
+5-959 = -954
+solution mod 10
+
+46-46 = 0
+solution mod 1
+
+0+11 = 11
+solution mod 0
+
+11-11 = 0
+solution mod 1
+
+0-92 = -92
+solution mod 0
+
+8-8 = 0
+solution mod 1
+
+0+98 = 98
+solution mod 0
+
+98+31 = 129
+solution mod 1
+
+29+10 = 39
+solution mod 0
+
+39-35 = 4
+solution mod 0
+
+4+96 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44+62 = 106
+solution mod 1
+
+6-30 = -24
+solution mod 1
+
+76+64 = 140
+solution mod 1
+
+40+90 = 130
+solution mod 1
+
+30+591 = 621
+solution mod 6
+
+21+79 = 100
+solution mod 1
+
+0-68 = -68
+solution mod 0
+
+32+33 = 65
+solution mod 0
+
+65-762 = -697
+solution mod 7
+
+3+97 = 100
+solution mod 1
+
+0-15 = -15
+solution mod 0
+
+85-78 = 7
+solution mod 0
+
+7-4 = 3
+solution mod 0
+
+3-844 = -841
+solution mod 9
+
+59+28 = 87
+solution mod 0
+
+87-87 = 0
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39-539 = -500
+solution mod 6
+
+0+14 = 14
+solution mod 0
+
+14-14 = 0
+solution mod 1
+
+0+10 = 10
+solution mod 0
+
+10-10 = 0
+solution mod 1
+
+0-73 = -73
+solution mod 0
+
+27-38 = -11
+solution mod 1
+
+89-12 = 77
+solution mod 0
+
+77+45 = 122
+solution mod 1
+
+22+73 = 95
+solution mod 0
+
+95-85 = 10
+solution mod 0
+
+10-245 = -235
+solution mod 3
+
+65-54 = 11
+solution mod 0
+
+11+9 = 20
+solution mod 0
+
+20-20 = 0
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47+32 = 79
+solution mod 0
+
+79+42 = 121
+solution mod 1
+
+21+79 = 100
+solution mod 1
+
+0-39 = -39
+solution mod 0
+
+61-818 = -757
+solution mod 8
+
+43-3 = 40
+solution mod 0
+
+40+64 = 104
+solution mod 1
+
+4+590 = 594
+solution mod 5
+
+94+406 = 500
+solution mod 5
+
+0+97 = 97
+solution mod 0
+
+97-997 = -900
+solution mod 10
+
+0-39 = -39
+solution mod 0
+
+61-558 = -497
+solution mod 5
+
+3-40 = -37
+solution mod 1
+
+63+37 = 100
+solution mod 1
+
+0-82 = -82
+solution mod 0
+
+18+29 = 47
+solution mod 0
+
+47-47 = 0
+solution mod 1
+
+0-23 = -23
+solution mod 0
+
+77+93 = 170
+solution mod 1
+
+70+97 = 167
+solution mod 1
+
+67+23 = 90
+solution mod 0
+
+90+10 = 100
+solution mod 1
+
+0+514 = 514
+solution mod 5
+
+14+96 = 110
+solution mod 1
+
+10+90 = 100
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71-20 = 51
+solution mod 0
+
+51-14 = 37
+solution mod 0
+
+37-67 = -30
+solution mod 1
+
+70-85 = -15
+solution mod 1
+
+85+15 = 100
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76-1 = 75
+solution mod 0
+
+75+25 = 100
+solution mod 1
+
+0-30 = -30
+solution mod 0
+
+70-51 = 19
+solution mod 0
+
+19-619 = -600
+solution mod 7
+
+0-34 = -34
+solution mod 0
+
+66+411 = 477
+solution mod 4
+
+77+354 = 431
+solution mod 4
+
+31+69 = 100
+solution mod 1
+
+0-878 = -878
+solution mod 8
+
+22+34 = 56
+solution mod 0
+
+56-56 = 0
+solution mod 1
+
+0-7 = -7
+solution mod 0
+
+93+7 = 100
+solution mod 1
+
+0+275 = 275
+solution mod 2
+
+75-834 = -759
+solution mod 8
+
+41-99 = -58
+solution mod 1
+
+42-230 = -188
+solution mod 2
+
+12-90 = -78
+solution mod 1
+
+22+78 = 100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23-723 = -700
+solution mod 8
+
+0-840 = -840
+solution mod 8
+
+60+368 = 428
+solution mod 4
+
+28-328 = -300
+solution mod 4
+
+0-27 = -27
+solution mod 0
+
+73+27 = 100
+solution mod 1
+
+0-29 = -29
+solution mod 0
+
+71-36 = 35
+solution mod 0
+
+35+114 = 149
+solution mod 1
+
+49-649 = -600
+solution mod 7
+
+0+79 = 79
+solution mod 0
+
+79+710 = 789
+solution mod 7
+
+89+67 = 156
+solution mod 1
+
+56-27 = 29
+solution mod 0
+
+29-29 = 0
+solution mod 1
+
+0-62 = -62
+solution mod 0
+
+38+39 = 77
+solution mod 0
+
+77+93 = 170
+solution mod 1
+
+70+61 = 131
+solution mod 1
+
+31+43 = 74
+solution mod 0
+
+74+70 = 144
+solution mod 1
+
+44-274 = -230
+solution mod 3
+
+70-70 = 0
+solution mod 1
+
+0-208 = -208
+solution mod 2
+
+92-92 = 0
+solution mod 1
+
+0-829 = -829
+solution mod 8
+
+71-54 = 17
+solution mod 0
+
+17+53 = 70
+solution mod 0
+
+70-70 = 0
+solution mod 1
+
+0+26 = 26
+solution mod 0
+
+26-73 = -47
+solution mod 1
+
+53-24 = 29
+solution mod 0
+
+29+271 = 300
+solution mod 3
+
+0+209 = 209
+solution mod 2
+
+9-509 = -500
+solution mod 6
+
+0+48 = 48
+solution mod 0
+
+48-48 = 0
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61+39 = 100
+solution mod 1
+
+0-3 = -3
+solution mod 0
+
+97-197 = -100
+solution mod 1
+
+0+64 = 64
+solution mod 0
+
+64-86 = -22
+solution mod 1
+
+78-18 = 60
+solution mod 0
+
+60-91 = -31
+solution mod 1
+
+69-55 = 14
+solution mod 0
+
+14-14 = 0
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23-31 = -8
+solution mod 1
+
+92+90 = 182
+solution mod 1
+
+82-788 = -706
+solution mod 8
+
+94+417 = 511
+solution mod 5
+
+11+19 = 30
+solution mod 0
+
+30-822 = -792
+solution mod 8
+
+8+947 = 955
+solution mod 9
+
+55+16 = 71
+solution mod 0
+
+71-601 = -530
+solution mod 6
+
+70-91 = -21
+solution mod 1
+
+79-79 = 0
+solution mod 1
+
+0+1 = 1
+solution mod 0
+
+1-41 = -40
+solution mod 1
+
+60+40 = 100
+solution mod 1
+
+0-64 = -64
+solution mod 0
+
+36-36 = 0
+solution mod 1
+
+0+593 = 593
+solution mod 5
+
+93-23 = 70
+solution mod 0
+
+70+909 = 979
+solution mod 9
+
+79-79 = 0
+solution mod 1
+
+0-40 = -40
+solution mod 0
+
+60+46 = 106
+solution mod 1
+
+6+6 = 12
+solution mod 0
+
+12+88 = 100
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2+55 = 57
+solution mod 0
+
+57-69 = -12
+solution mod 1
+
+88+410 = 498
+solution mod 4
+
+98+558 = 656
+solution mod 6
+
+56+596 = 652
+solution mod 6
+
+52+56 = 108
+solution mod 1
+
+8+34 = 42
+solution mod 0
+
+42+58 = 100
+solution mod 1
+
+0-58 = -58
+solution mod 0
+
+42-90 = -48
+solution mod 1
+
+52-91 = -39
+solution mod 1
+
+61-61 = 0
+solution mod 1
+
+0+22 = 22
+solution mod 0
+
+22+78 = 100
+solution mod 1
+
+0+962 = 962
+solution mod 9
+
+62-5 = 57
+solution mod 0
+
+57+571 = 628
+solution mod 6
+
+28+22 = 50
+solution mod 0
+
+50-48 = 2
+solution mod 0
+
+2-2 = 0
+solution mod 1
+
+0-63 = -63
+solution mod 0
+
+37+42 = 79
+solution mod 0
+
+79+76 = 155
+solution mod 1
+
+55+53 = 108
+solution mod 1
+
+8-54 = -46
+solution mod 1
+
+54-58 = -4
+solution mod 1
+
+96+25 = 121
+solution mod 1
+
+21-43 = -22
+solution mod 1
+
+78+22 = 100
+solution mod 1
+
+0-43 = -43
+solution mod 0
+
+57-45 = 12
+solution mod 0
+
+12+81 = 93
+solution mod 0
+
+93+51 = 144
+solution mod 1
+
+44-39 = 5
+solution mod 0
+
+5-9 = -4
+solution mod 1
+
+96-90 = 6
+solution mod 0
+
+6-5 = 1
+solution mod 0
+
+1+47 = 48
+solution mod 0
+
+48+98 = 146
+solution mod 1
+
+46-66 = -20
+solution mod 1
+
+80+126 = 206
+solution mod 2
+
+6-36 = -30
+solution mod 1
+
+70-35 = 35
+solution mod 0
+
+35+65 = 100
+solution mod 1
+
+0-274 = -274
+solution mod 2
+
+26+74 = 100
+solution mod 1
+
+0+57 = 57
+solution mod 0
+
+57-93 = -36
+solution mod 1
+
+64+35 = 99
+solution mod 0
+
+99+1 = 100
+solution mod 1
+
+0-84 = -84
+solution mod 0
+
+16+93 = 109
+solution mod 1
+
+9+54 = 63
+solution mod 0
+
+63+37 = 100
+solution mod 1
+
+0-74 = -74
+solution mod 0
+
+26+120 = 146
+solution mod 1
+
+46-23 = 23
+solution mod 0
+
+23+17 = 40
+solution mod 0
+
+40+96 = 136
+solution mod 1
+
+36-36 = 0
+solution mod 1
+
+0-34 = -34
+solution mod 0
+
+66+63 = 129
+solution mod 1
+
+29-29 = 0
+solution mod 1
+
+0+292 = 292
+solution mod 2
+
+92-705 = -613
+solution mod 7
+
+87-87 = 0
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0+724 = 724
+solution mod 7
+
+24+76 = 100
+solution mod 1
+
+0+98 = 98
+solution mod 0
+
+98+24 = 122
+solution mod 1
+
+22+30 = 52
+solution mod 0
+
+52-69 = -17
+solution mod 1
+
+83-83 = 0
+solution mod 1
+
+0-84 = -84
+solution mod 0
+
+16-16 = 0
+solution mod 1
+
+0+631 = 631
+solution mod 6
+
+31+69 = 100
+solution mod 1
+
+0+10 = 10
+solution mod 0
+
+10-10 = 0
+solution mod 1
+
+0+25 = 25
+solution mod 0
+
+25-55 = -30
+solution mod 1
+
+70+85 = 155
+solution mod 1
+
+55-55 = 0
+solution mod 1
+
+0-65 = -65
+solution mod 0
+
+35-35 = 0
+solution mod 1
+
+0+86 = 86
+solution mod 0
+
+86+14 = 100
+solution mod 1
+
+0+603 = 603
+solution mod 6
+
+3+76 = 79
+solution mod 0
+
+79+21 = 100
+solution mod 1
+
+0+7 = 7
+solution mod 0
+
+7-7 = 0
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95+12 = 107
+solution mod 1
+
+7+50 = 57
+solution mod 0
+
+57+337 = 394
+solution mod 3
+
+94+6 = 100
+solution mod 1
+
+0-42 = -42
+solution mod 0
+
+58+542 = 600
+solution mod 6
+
+0+91 = 91
+solution mod 0
+
+91+13 = 104
+solution mod 1
+
+4+50 = 54
+solution mod 0
+
+54+59 = 113
+solution mod 1
+
+13-85 = -72
+solution mod 1
+
+28-28 = 0
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7-54 = -47
+solution mod 1
+
+53-942 = -889
+solution mod 9
+
+11-3 = 8
+solution mod 0
+
+8-890 = -882
+solution mod 9
+
+18+79 = 97
+solution mod 0
+
+97+845 = 942
+solution mod 9
+
+42-342 = -300
+solution mod 4
+
+0+588 = 588
+solution mod 5
+
+88-42 = 46
+solution mod 0
+
+46-46 = 0
+solution mod 1
+
+0+40 = 40
+solution mod 0
+
+40-40 = 0
+solution mod 1
+
+0-48 = -48
+solution mod 0
+
+52+62 = 114
+solution mod 1
+
+14-59 = -45
+solution mod 1
+
+55+45 = 100
+solution mod 1
+
+0+6 = 6
+solution mod 0
+
+6+13 = 19
+solution mod 0
+
+19-19 = 0
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16-66 = -50
+solution mod 1
+
+50+856 = 906
+solution mod 9
+
+6-62 = -56
+solution mod 1
+
+44+11 = 55
+solution mod 0
+
+55-55 = 0
+solution mod 1
+
+0+423 = 423
+solution mod 4
+
+23-26 = -3
+solution mod 1
+
+97-81 = 16
+solution mod 0
+
+16+16 = 32
+solution mod 0
+
+32-90 = -58
+solution mod 1
+
+42-42 = 0
+solution mod 1
+
+0-37 = -37
+solution mod 0
+
+63-970 = -907
+solution mod 10
+
+93-55 = 38
+solution mod 0
+
+38+17 = 55
+solution mod 0
+
+55+26 = 81
+solution mod 0
+
+81+351 = 432
+solution mod 4
+
+32+368 = 400
+solution mod 4
+
+0-443 = -443
+solution mod 4
+
+57-75 = -18
+solution mod 1
+
+82-71 = 11
+solution mod 0
+
+11+89 = 100
+solution mod 1
+
+0+901 = 901
+solution mod 9
+
+1-325 = -324
+solution mod 4
+
+76-576 = -500
+solution mod 6
+
+0-95 = -95
+solution mod 0
+
+5+14 = 19
+solution mod 0
+
+19+38 = 57
+solution mod 0
+
+57-57 = 0
+solution mod 1
+
+0-66 = -66
+solution mod 0
+
+34-34 = 0
+solution mod 1
+
+0-586 = -586
+solution mod 5
+
+14+91 = 105
+solution mod 1
+
+5+86 = 91
+solution mod 0
+
+91+9 = 100
+solution mod 1
+
+0-85 = -85
+solution mod 0
+
+15+85 = 100
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31-824 = -793
+solution mod 8
+
+7-7 = 0
+solution mod 1
+
+0+219 = 219
+solution mod 2
+
+19-96 = -77
+solution mod 1
+
+23+72 = 95
+solution mod 0
+
+95+4 = 99
+solution mod 0
+
+99+58 = 157
+solution mod 1
+
+57+69 = 126
+solution mod 1
+
+26-13 = 13
+solution mod 0
+
+13-813 = -800
+solution mod 9
+
+0-4 = -4
+solution mod 0
+
+96+667 = 763
+solution mod 7
+
+63-60 = 3
+solution mod 0
+
+3-23 = -20
+solution mod 1
+
+80+93 = 173
+solution mod 1
+
+73+27 = 100
+solution mod 1
+
+0-41 = -41
+solution mod 0
+
+59+41 = 100
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39-648 = -609
+solution mod 7
+
+91+55 = 146
+solution mod 1
+
+46+49 = 95
+solution mod 0
+
+95+38 = 133
+solution mod 1
+
+33+67 = 100
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98+52 = 150
+solution mod 1
+
+50-66 = -16
+solution mod 1
+
+84+20 = 104
+solution mod 1
+
+4+45 = 49
+solution mod 0
+
+49+46 = 95
+solution mod 0
+
+95+35 = 130
+solution mod 1
+
+30+2 = 32
+solution mod 0
+
+32+432 = 464
+solution mod 4
+
+64+33 = 97
+solution mod 0
+
+97+40 = 137
+solution mod 1
+
+37-37 = 0
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31+869 = 900
+solution mod 9
+
+0+678 = 678
+solution mod 6
+
+78+76 = 154
+solution mod 1
+
+54-654 = -600
+solution mod 7
+
+0+89 = 89
+solution mod 0
+
+89+38 = 127
+solution mod 1
+
+27-927 = -900
+solution mod 10
+
+0-777 = -777
+solution mod 7
+
+23+456 = 479
+solution mod 4
+
+79+21 = 100
+solution mod 1
+
+0+479 = 479
+solution mod 4
+
+79+21 = 100
+solution mod 1
+
+0+587 = 587
+solution mod 5
+
+87-87 = 0
+solution mod 1
+
+0-47 = -47
+solution mod 0
+
+53+74 = 127
+solution mod 1
+
+27+173 = 200
+solution mod 2
+
+0-44 = -44
+solution mod 0
+
+56-16 = 40
+solution mod 0
+
+40-48 = -8
+solution mod 1
+
+92+83 = 175
+solution mod 1
+
+75-348 = -273
+solution mod 3
+
+27+803 = 830
+solution mod 8
+
+30+219 = 249
+solution mod 2
+
+49-91 = -42
+solution mod 1
+
+58+42 = 100
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+58 = 78
+solution mod 0
+
+78+8 = 86
+solution mod 0
+
+86+369 = 455
+solution mod 4
+
+55-19 = 36
+solution mod 0
+
+36+28 = 64
+solution mod 0
+
+64-3 = 61
+solution mod 0
+
+61+39 = 100
+solution mod 1
+
+0+97 = 97
+solution mod 0
+
+97-857 = -760
+solution mod 8
+
+40+689 = 729
+solution mod 7
+
+29+275 = 304
+solution mod 3
+
+4-62 = -58
+solution mod 1
+
+42-41 = 1
+solution mod 0
+
+1-54 = -53
+solution mod 1
+
+47-81 = -34
+solution mod 1
+
+66+85 = 151
+solution mod 1
+
+51-12 = 39
+solution mod 0
+
+39+61 = 100
+solution mod 1
+
+0-45 = -45
+solution mod 0
+
+55+86 = 141
+solution mod 1
+
+41+17 = 58
+solution mod 0
+
+58+42 = 100
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47+53 = 100
+solution mod 1
+
+0+99 = 99
+solution mod 0
+
+99+1 = 100
+solution mod 1
+
+0-297 = -297
+solution mod 2
+
+3-94 = -91
+solution mod 1
+
+9+93 = 102
+solution mod 1
+
+2+998 = 1000
+solution mod 10
+
+0+90 = 90
+solution mod 0
+
+90-660 = -570
+solution mod 6
+
+30+189 = 219
+solution mod 2
+
+19+31 = 50
+solution mod 0
+
+50+50 = 100
+solution mod 1
+
+0+90 = 90
+solution mod 0
+
+90-61 = 29
+solution mod 0
+
+29-61 = -32
+solution mod 1
+
+68+47 = 115
+solution mod 1
+
+15+90 = 105
+solution mod 1
+
+5+146 = 151
+solution mod 1
+
+51-956 = -905
+solution mod 10
+
+95-87 = 8
+solution mod 0
+
+8-97 = -89
+solution mod 1
+
+11-80 = -69
+solution mod 1
+
+31+68 = 99
+solution mod 0
+
+99-99 = 0
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31-58 = -27
+solution mod 1
+
+73-8 = 65
+solution mod 0
+
+65-365 = -300
+solution mod 4
+
+0-75 = -75
+solution mod 0
+
+25+77 = 102
+solution mod 1
+
+2+37 = 39
+solution mod 0
+
+39-622 = -583
+solution mod 6
+
+17+83 = 100
+solution mod 1
+
+0+29 = 29
+solution mod 0
+
+29+28 = 57
+solution mod 0
+
+57-57 = 0
+solution mod 1
+
+0-68 = -68
+solution mod 0
+
+32-32 = 0
+solution mod 1
+
+0+66 = 66
+solution mod 0
+
+66-244 = -178
+solution mod 2
+
+22-60 = -38
+solution mod 1
+
+62-62 = 0
+solution mod 1
+
+0-47 = -47
+solution mod 0
+
+53-553 = -500
+solution mod 6
+
+0-66 = -66
+solution mod 0
+
+34+66 = 100
+solution mod 1
+
+0+30 = 30
+solution mod 0
+
+30+570 = 600
+solution mod 6
+
+0+18 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98-345 = -247
+solution mod 3
+
+53+147 = 200
+solution mod 2
+
+0+179 = 179
+solution mod 1
+
+79+21 = 100
+solution mod 1
+
+0+952 = 952
+solution mod 9
+
+52+464 = 516
+solution mod 5
+
+16-16 = 0
+solution mod 1
+
+0+69 = 69
+solution mod 0
+
+69-7 = 62
+solution mod 0
+
+62+38 = 100
+solution mod 1
+
+0-368 = -368
+solution mod 3
+
+32+325 = 357
+solution mod 3
+
+57+43 = 100
+solution mod 1
+
+0-75 = -75
+solution mod 0
+
+25-82 = -57
+solution mod 1
+
+43+80 = 123
+solution mod 1
+
+23+16 = 39
+solution mod 0
+
+39+6 = 45
+solution mod 0
+
+45-2 = 43
+solution mod 0
+
+43+57 = 100
+solution mod 1
+
+0+54 = 54
+solution mod 0
+
+54-54 = 0
+solution mod 1
+
+0+121 = 121
+solution mod 1
+
+21+679 = 700
+solution mod 7
+
+0+33 = 33
+solution mod 0
+
+33+67 = 100
+solution mod 1
+
+0+17 = 17
+solution mod 0
+
+17+30 = 47
+solution mod 0
+
+47+56 = 103
+solution mod 1
+
+3+56 = 59
+solution mod 0
+
+59-94 = -35
+solution mod 1
+
+65+735 = 800
+solution mod 8
+
+0-10 = -10
+solution mod 0
+
+90-899 = -809
+solution mod 9
+
+91-91 = 0
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87-75 = 12
+solution mod 0
+
+12+247 = 259
+solution mod 2
+
+59+76 = 135
+solution mod 1
+
+35+65 = 100
+solution mod 1
+
+0-45 = -45
+solution mod 0
+
+55-64 = -9
+solution mod 1
+
+91+23 = 114
+solution mod 1
+
+14-97 = -83
+solution mod 1
+
+17+180 = 197
+solution mod 1
+
+97-42 = 55
+solution mod 0
+
+55+45 = 100
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71+86 = 157
+solution mod 1
+
+57+742 = 799
+solution mod 7
+
+99-351 = -252
+solution mod 3
+
+48+81 = 129
+solution mod 1
+
+29+69 = 98
+solution mod 0
+
+98+30 = 128
+solution mod 1
+
+28-28 = 0
+solution mod 1
+
+0+67 = 67
+solution mod 0
+
+67-167 = -100
+solution mod 1
+
+0-33 = -33
+solution mod 0
+
+67-349 = -282
+solution mod 3
+
+18+1 = 19
+solution mod 0
+
+19+60 = 79
+solution mod 0
+
+79+21 = 100
+solution mod 1
+
+0-50 = -50
+solution mod 0
+
+50+42 = 92
+solution mod 0
+
+92+8 = 100
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+26 = 122
+solution mod 1
+
+22-22 = 0
+solution mod 1
+
+0-969 = -969
+solution mod 9
+
+31-88 = -57
+solution mod 1
+
+43+769 = 812
+solution mod 8
+
+12+64 = 76
+solution mod 0
+
+76-76 = 0
+solution mod 1
+
+0+52 = 52
+solution mod 0
+
+52+67 = 119
+solution mod 1
+
+19+72 = 91
+solution mod 0
+
+91-91 = 0
+solution mod 1
+
+0+55 = 55
+solution mod 0
+
+55-646 = -591
+solution mod 6
+
+9+991 = 1000
+solution mod 10
+
+0+45 = 45
+solution mod 0
+
+45+92 = 137
+solution mod 1
+
+37+17 = 54
+solution mod 0
+
+54+73 = 127
+solution mod 1
+
+27-75 = -48
+solution mod 1
+
+52-11 = 41
+solution mod 0
+
+41-29 = 12
+solution mod 0
+
+12-27 = -15
+solution mod 1
+
+85-85 = 0
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0-809 = -809
+solution mod 8
+
+91-9 = 82
+solution mod 0
+
+82+94 = 176
+solution mod 1
+
+76+28 = 104
+solution mod 1
+
+4+94 = 98
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0+45 = 45
+solution mod 0
+
+45+55 = 100
+solution mod 1
+
+0-48 = -48
+solution mod 0
+
+52+48 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44-92 = -48
+solution mod 1
+
+52+59 = 111
+solution mod 1
+
+11-48 = -37
+solution mod 1
+
+63-63 = 0
+solution mod 1
+
+0+89 = 89
+solution mod 0
+
+89-55 = 34
+solution mod 0
+
+34-34 = 0
+solution mod 1
+
+0+54 = 54
+solution mod 0
+
+54+946 = 1000
+solution mod 10
+
+0-41 = -41
+solution mod 0
+
+59-59 = 0
+solution mod 1
+
+0-47 = -47
+solution mod 0
+
+53-93 = -40
+solution mod 1
+
+60+93 = 153
+solution mod 1
+
+53-26 = 27
+solution mod 0
+
+27+91 = 118
+solution mod 1
+
+18-72 = -54
+solution mod 1
+
+46-909 = -863
+solution mod 9
+
+37+63 = 100
+solution mod 1
+
+0+63 = 63
+solution mod 0
+
+63+37 = 100
+solution mod 1
+
+0-75 = -75
+solution mod 0
+
+25-42 = -17
+solution mod 1
+
+83+47 = 130
+solution mod 1
+
+30-61 = -31
+solution mod 1
+
+69-14 = 55
+solution mod 0
+
+55-69 = -14
+solution mod 1
+
+86+89 = 175
+solution mod 1
+
+75+28 = 103
+solution mod 1
+
+3-31 = -28
+solution mod 1
+
+72+78 = 150
+solution mod 1
+
+50+11 = 61
+solution mod 0
+
+61-61 = 0
+solution mod 1
+
+0+57 = 57
+solution mod 0
+
+57-20 = 37
+solution mod 0
+
+37-37 = 0
+solution mod 1
+
+0-59 = -59
+solution mod 0
+
+41-54 = -13
+solution mod 1
+
+87-87 = 0
+solution mod 1
+
+0+45 = 45
+solution mod 0
+
+45+55 = 100
+solution mod 1
+
+0+518 = 518
+solution mod 5
+
+18-18 = 0
+solution mod 1
+
+0+77 = 77
+solution mod 0
+
+77+23 = 100
+solution mod 1
+
+0-91 = -91
+solution mod 0
+
+9+87 = 96
+solution mod 0
+
+96-96 = 0
+solution mod 1
+
+0-42 = -42
+solution mod 0
+
+58-75 = -17
+solution mod 1
+
+83-916 = -833
+solution mod 9
+
+67+33 = 100
+solution mod 1
+
+0-305 = -305
+solution mod 3
+
+95-95 = 0
+solution mod 1
+
+0+17 = 17
+solution mod 0
+
+17-1 = 16
+solution mod 0
+
+16-50 = -34
+solution mod 1
+
+66+26 = 92
+solution mod 0
+
+92-18 = 74
+solution mod 0
+
+74-44 = 30
+solution mod 0
+
+30+5 = 35
+solution mod 0
+
+35+27 = 62
+solution mod 0
+
+62-45 = 17
+solution mod 0
+
+17-17 = 0
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87+13 = 100
+solution mod 1
+
+0+46 = 46
+solution mod 0
+
+46+719 = 765
+solution mod 7
+
+65+775 = 840
+solution mod 8
+
+40-29 = 11
+solution mod 0
+
+11-11 = 0
+solution mod 1
+
+0+551 = 551
+solution mod 5
+
+51-61 = -10
+solution mod 1
+
+90+10 = 100
+solution mod 1
+
+0-58 = -58
+solution mod 0
+
+42+358 = 400
+solution mod 4
+
+0+48 = 48
+solution mod 0
+
+48+51 = 99
+solution mod 0
+
+99+410 = 509
+solution mod 5
+
+9+2 = 11
+solution mod 0
+
+11-789 = -778
+solution mod 8
+
+22-7 = 15
+solution mod 0
+
+15+12 = 27
+solution mod 0
+
+27+24 = 51
+solution mod 0
+
+51-51 = 0
+solution mod 1
+
+0+769 = 769
+solution mod 7
+
+69+80 = 149
+solution mod 1
+
+49-346 = -297
+solution mod 3
+
+3-92 = -89
+solution mod 1
+
+11-561 = -550
+solution mod 6
+
+50+29 = 79
+solution mod 0
+
+79-56 = 23
+solution mod 0
+
+23-23 = 0
+solution mod 1
+
+0-847 = -847
+solution mod 8
+
+53-85 = -32
+solution mod 1
+
+68-768 = -700
+solution mod 8
+
+0+93 = 93
+solution mod 0
+
+93+39 = 132
+solution mod 1
+
+32-81 = -49
+solution mod 1
+
+51+42 = 93
+solution mod 0
+
+93+36 = 129
+solution mod 1
+
+29+371 = 400
+solution mod 4
+
+0-237 = -237
+solution mod 2
+
+63-92 = -29
+solution mod 1
+
+71-50 = 21
+solution mod 0
+
+21+986 = 1007
+solution mod 10
+
+7-22 = -15
+solution mod 1
+
+85+3 = 88
+solution mod 0
+
+88-92 = -4
+solution mod 1
+
+96+504 = 600
+solution mod 6
+
+0+112 = 112
+solution mod 1
+
+12+88 = 100
+solution mod 1
+
+0-24 = -24
+solution mod 0
+
+76-43 = 33
+solution mod 0
+
+33+34 = 67
+solution mod 0
+
+67+97 = 164
+solution mod 1
+
+64+80 = 144
+solution mod 1
+
+44+51 = 95
+solution mod 0
+
+95-90 = 5
+solution mod 0
+
+5-34 = -29
+solution mod 1
+
+71+29 = 100
+solution mod 1
+
+0-20 = -20
+solution mod 0
+
+80+91 = 171
+solution mod 1
+
+71+35 = 106
+solution mod 1
+
+6-46 = -40
+solution mod 1
+
+60+41 = 101
+solution mod 1
+
+1-75 = -74
+solution mod 1
+
+26-826 = -800
+solution mod 9
+
+0-64 = -64
+solution mod 0
+
+36+64 = 100
+solution mod 1
+
+0+8 = 8
+solution mod 0
+
+8-8 = 0
+solution mod 1
+
+0+924 = 924
+solution mod 9
+
+24+76 = 100
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95-62 = 33
+solution mod 0
+
+33-983 = -950
+solution mod 10
+
+50-74 = -24
+solution mod 1
+
+76+806 = 882
+solution mod 8
+
+82-85 = -3
+solution mod 1
+
+97-95 = 2
+solution mod 0
+
+2+98 = 100
+solution mod 1
+
+0+79 = 79
+solution mod 0
+
+79-42 = 37
+solution mod 0
+
+37-37 = 0
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2+23 = 25
+solution mod 0
+
+25-74 = -49
+solution mod 1
+
+51+97 = 148
+solution mod 1
+
+48+30 = 78
+solution mod 0
+
+78-78 = 0
+solution mod 1
+
+0-66 = -66
+solution mod 0
+
+34+77 = 111
+solution mod 1
+
+11+89 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44+84 = 128
+solution mod 1
+
+28-228 = -200
+solution mod 3
+
+0-57 = -57
+solution mod 0
+
+43-43 = 0
+solution mod 1
+
+0-26 = -26
+solution mod 0
+
+74+98 = 172
+solution mod 1
+
+72-27 = 45
+solution mod 0
+
+45-73 = -28
+solution mod 1
+
+72-33 = 39
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0-39 = -39
+solution mod 0
+
+61+93 = 154
+solution mod 1
+
+54+46 = 100
+solution mod 1
+
+0+725 = 725
+solution mod 7
+
+25+75 = 100
+solution mod 1
+
+0+584 = 584
+solution mod 5
+
+84-84 = 0
+solution mod 1
+
+0-830 = -830
+solution mod 8
+
+70-1 = 69
+solution mod 0
+
+69+31 = 100
+solution mod 1
+
+0-64 = -64
+solution mod 0
+
+36+64 = 100
+solution mod 1
+
+0-75 = -75
+solution mod 0
+
+25-25 = 0
+solution mod 1
+
+0+86 = 86
+solution mod 0
+
+86+12 = 98
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0-94 = -94
+solution mod 0
+
+6+554 = 560
+solution mod 5
+
+60+87 = 147
+solution mod 1
+
+47+66 = 113
+solution mod 1
+
+13+7 = 20
+solution mod 0
+
+20-38 = -18
+solution mod 1
+
+82+36 = 118
+solution mod 1
+
+18-7 = 11
+solution mod 0
+
+11-33 = -22
+solution mod 1
+
+78-78 = 0
+solution mod 1
+
+0+68 = 68
+solution mod 0
+
+68+7 = 75
+solution mod 0
+
+75+43 = 118
+solution mod 1
+
+18-50 = -32
+solution mod 1
+
+68+986 = 1054
+solution mod 10
+
+54+46 = 100
+solution mod 1
+
+0-86 = -86
+solution mod 0
+
+14+34 = 48
+solution mod 0
+
+48-40 = 8
+solution mod 0
+
+8-454 = -446
+solution mod 5
+
+54-35 = 19
+solution mod 0
+
+19+81 = 100
+solution mod 1
+
+0+70 = 70
+solution mod 0
+
+70-8 = 62
+solution mod 0
+
+62+85 = 147
+solution mod 1
+
+47+353 = 400
+solution mod 4
+
+0-355 = -355
+solution mod 3
+
+45-47 = -2
+solution mod 1
+
+98+37 = 135
+solution mod 1
+
+35+65 = 100
+solution mod 1
+
+0-19 = -19
+solution mod 0
+
+81-481 = -400
+solution mod 5
+
+0+94 = 94
+solution mod 0
+
+94+81 = 175
+solution mod 1
+
+75-97 = -22
+solution mod 1
+
+78+170 = 248
+solution mod 2
+
+48+52 = 100
+solution mod 1
+
+0+97 = 97
+solution mod 0
+
+97-194 = -97
+solution mod 1
+
+3-506 = -503
+solution mod 6
+
+97+53 = 150
+solution mod 1
+
+50+12 = 62
+solution mod 0
+
+62-90 = -28
+solution mod 1
+
+72-457 = -385
+solution mod 4
+
+15+85 = 100
+solution mod 1
+
+0+72 = 72
+solution mod 0
+
+72+452 = 524
+solution mod 5
+
+24+476 = 500
+solution mod 5
+
+0+582 = 582
+solution mod 5
+
+82-94 = -12
+solution mod 1
+
+88+62 = 150
+solution mod 1
+
+50+82 = 132
+solution mod 1
+
+32+68 = 100
+solution mod 1
+
+0-1 = -1
+solution mod 0
+
+99+915 = 1014
+solution mod 10
+
+14+98 = 112
+solution mod 1
+
+12-12 = 0
+solution mod 1
+
+0+79 = 79
+solution mod 0
+
+79+85 = 164
+solution mod 1
+
+64-764 = -700
+solution mod 8
+
+0-86 = -86
+solution mod 0
+
+14+31 = 45
+solution mod 0
+
+45-45 = 0
+solution mod 1
+
+0-98 = -98
+solution mod 0
+
+2-26 = -24
+solution mod 1
+
+76-381 = -305
+solution mod 4
+
+95-95 = 0
+solution mod 1
+
+0+62 = 62
+solution mod 0
+
+62+991 = 1053
+solution mod 10
+
+53+19 = 72
+solution mod 0
+
+72+52 = 124
+solution mod 1
+
+24+276 = 300
+solution mod 3
+
+0+50 = 50
+solution mod 0
+
+50-91 = -41
+solution mod 1
+
+59+80 = 139
+solution mod 1
+
+39+77 = 116
+solution mod 1
+
+16-16 = 0
+solution mod 1
+
+0+45 = 45
+solution mod 0
+
+45-968 = -923
+solution mod 10
+
+77+78 = 155
+solution mod 1
+
+55+795 = 850
+solution mod 8
+
+50+13 = 63
+solution mod 0
+
+63-63 = 0
+solution mod 1
+
+0+10 = 10
+solution mod 0
+
+10-95 = -85
+solution mod 1
+
+15+970 = 985
+solution mod 9
+
+85+43 = 128
+solution mod 1
+
+28+72 = 100
+solution mod 1
+
+0+35 = 35
+solution mod 0
+
+35-435 = -400
+solution mod 5
+
+0+318 = 318
+solution mod 3
+
+18+86 = 104
+solution mod 1
+
+4-4 = 0
+solution mod 1
+
+0+59 = 59
+solution mod 0
+
+59+13 = 72
+solution mod 0
+
+72+28 = 100
+solution mod 1
+
+0+43 = 43
+solution mod 0
+
+43-670 = -627
+solution mod 7
+
+73-97 = -24
+solution mod 1
+
+76+88 = 164
+solution mod 1
+
+64+45 = 109
+solution mod 1
+
+9+48 = 57
+solution mod 0
+
+57-442 = -385
+solution mod 4
+
+15+125 = 140
+solution mod 1
+
+40+69 = 109
+solution mod 1
+
+9-9 = 0
+solution mod 1
+
+0+721 = 721
+solution mod 7
+
+21-43 = -22
+solution mod 1
+
+78-344 = -266
+solution mod 3
+
+34-89 = -55
+solution mod 1
+
+45+71 = 116
+solution mod 1
+
+16+84 = 100
+solution mod 1
+
+0-352 = -352
+solution mod 3
+
+48+56 = 104
+solution mod 1
+
+4-4 = 0
+solution mod 1
+
+0+913 = 913
+solution mod 9
+
+13+435 = 448
+solution mod 4
+
+48-48 = 0
+solution mod 1
+
+0+23 = 23
+solution mod 0
+
+23-91 = -68
+solution mod 1
+
+32-832 = -800
+solution mod 9
+
+0-426 = -426
+solution mod 4
+
+74+99 = 173
+solution mod 1
+
+73-73 = 0
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98+20 = 118
+solution mod 1
+
+18-701 = -683
+solution mod 7
+
+17-5 = 12
+solution mod 0
+
+12-12 = 0
+solution mod 1
+
+0+37 = 37
+solution mod 0
+
+37+26 = 63
+solution mod 0
+
+63+437 = 500
+solution mod 5
+
+0+74 = 74
+solution mod 0
+
+74+224 = 298
+solution mod 2
+
+98+35 = 133
+solution mod 1
+
+33-833 = -800
+solution mod 9
+
+0+984 = 984
+solution mod 9
+
+84+38 = 122
+solution mod 1
+
+22-45 = -23
+solution mod 1
+
+77+18 = 95
+solution mod 0
+
+95+5 = 100
+solution mod 1
+
+0-726 = -726
+solution mod 7
+
+74-44 = 30
+solution mod 0
+
+30-40 = -10
+solution mod 1
+
+90+63 = 153
+solution mod 1
+
+53+47 = 100
+solution mod 1
+
+0+21 = 21
+solution mod 0
+
+21+57 = 78
+solution mod 0
+
+78-24 = 54
+solution mod 0
+
+54-927 = -873
+solution mod 9
+
+27+70 = 97
+solution mod 0
+
+97-97 = 0
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28+72 = 100
+solution mod 1
+
+0-978 = -978
+solution mod 9
+
+22-22 = 0
+solution mod 1
+
+0-71 = -71
+solution mod 0
+
+29-620 = -591
+solution mod 6
+
+9-93 = -84
+solution mod 1
+
+16-16 = 0
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-82 = 0
+solution mod 1
+
+0-9 = -9
+solution mod 0
+
+91+40 = 131
+solution mod 1
+
+31-431 = -400
+solution mod 5
+
+0+52 = 52
+solution mod 0
+
+52+155 = 207
+solution mod 2
+
+7-871 = -864
+solution mod 9
+
+36+68 = 104
+solution mod 1
+
+4-29 = -25
+solution mod 1
+
+75-75 = 0
+solution mod 1
+
+0+98 = 98
+solution mod 0
+
+98+57 = 155
+solution mod 1
+
+55+54 = 109
+solution mod 1
+
+9+91 = 100
+solution mod 1
+
+0+289 = 289
+solution mod 2
+
+89-47 = 42
+solution mod 0
+
+42-36 = 6
+solution mod 0
+
+6+23 = 29
+solution mod 0
+
+29+86 = 115
+solution mod 1
+
+15+72 = 87
+solution mod 0
+
+87-28 = 59
+solution mod 0
+
+59-59 = 0
+solution mod 1
+
+0+42 = 42
+solution mod 0
+
+42+99 = 141
+solution mod 1
+
+41-49 = -8
+solution mod 1
+
+92+54 = 146
+solution mod 1
+
+46+96 = 142
+solution mod 1
+
+42-91 = -49
+solution mod 1
+
+51-41 = 10
+solution mod 0
+
+10-94 = -84
+solution mod 1
+
+16-58 = -42
+solution mod 1
+
+58+705 = 763
+solution mod 7
+
+63-83 = -20
+solution mod 1
+
+80+920 = 1000
+solution mod 10
+
+0-64 = -64
+solution mod 0
+
+36-36 = 0
+solution mod 1
+
+0-3 = -3
+solution mod 0
+
+97+69 = 166
+solution mod 1
+
+66-20 = 46
+solution mod 0
+
+46-46 = 0
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44-97 = -53
+solution mod 1
+
+47+53 = 100
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76-85 = -9
+solution mod 1
+
+91-48 = 43
+solution mod 0
+
+43+196 = 239
+solution mod 2
+
+39+61 = 100
+solution mod 1
+
+0-1 = -1
+solution mod 0
+
+99+101 = 200
+solution mod 2
+
+0+88 = 88
+solution mod 0
+
+88-82 = 6
+solution mod 0
+
+6+30 = 36
+solution mod 0
+
+36-313 = -277
+solution mod 3
+
+23-23 = 0
+solution mod 1
+
+0-663 = -663
+solution mod 6
+
+37-40 = -3
+solution mod 1
+
+97-37 = 60
+solution mod 0
+
+60-60 = 0
+solution mod 1
+
+0+4 = 4
+solution mod 0
+
+4+504 = 508
+solution mod 5
+
+8-28 = -20
+solution mod 1
+
+80+20 = 100
+solution mod 1
+
+0+54 = 54
+solution mod 0
+
+54+46 = 100
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+4 = 100
+solution mod 1
+
+0+18 = 18
+solution mod 0
+
+18+82 = 100
+solution mod 1
+
+0-479 = -479
+solution mod 4
+
+21+79 = 100
+solution mod 1
+
+0-604 = -604
+solution mod 6
+
+96-96 = 0
+solution mod 1
+
+0-31 = -31
+solution mod 0
+
+69+42 = 111
+solution mod 1
+
+11+654 = 665
+solution mod 6
+
+65-965 = -900
+solution mod 10
+
+0+46 = 46
+solution mod 0
+
+46-37 = 9
+solution mod 0
+
+9-19 = -10
+solution mod 1
+
+90-90 = 0
+solution mod 1
+
+0-49 = -49
+solution mod 0
+
+51-2 = 49
+solution mod 0
+
+49+75 = 124
+solution mod 1
+
+24-66 = -42
+solution mod 1
+
+58-944 = -886
+solution mod 9
+
+14-26 = -12
+solution mod 1
+
+88+18 = 106
+solution mod 1
+
+6+22 = 28
+solution mod 0
+
+28+954 = 982
+solution mod 9
+
+82+18 = 100
+solution mod 1
+
+0-780 = -780
+solution mod 7
+
+20+3 = 23
+solution mod 0
+
+23-23 = 0
+solution mod 1
+
+0-74 = -74
+solution mod 0
+
+26+274 = 300
+solution mod 3
+
+0+39 = 39
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95-974 = -879
+solution mod 9
+
+21-42 = -21
+solution mod 1
+
+79-934 = -855
+solution mod 9
+
+45+98 = 143
+solution mod 1
+
+43-90 = -47
+solution mod 1
+
+53+7 = 60
+solution mod 0
+
+60-49 = 11
+solution mod 0
+
+11-947 = -936
+solution mod 10
+
+64-72 = -8
+solution mod 1
+
+92-678 = -586
+solution mod 6
+
+14-814 = -800
+solution mod 9
+
+0+13 = 13
+solution mod 0
+
+13+87 = 100
+solution mod 1
+
+0+371 = 371
+solution mod 3
+
+71-36 = 35
+solution mod 0
+
+35+16 = 51
+solution mod 0
+
+51+49 = 100
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87+5 = 92
+solution mod 0
+
+92-80 = 12
+solution mod 0
+
+12+88 = 100
+solution mod 1
+
+0+33 = 33
+solution mod 0
+
+33-33 = 0
+solution mod 1
+
+0+60 = 60
+solution mod 0
+
+60+40 = 100
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71-71 = 0
+solution mod 1
+
+0-76 = -76
+solution mod 0
+
+24+6 = 30
+solution mod 0
+
+30-574 = -544
+solution mod 6
+
+56-56 = 0
+solution mod 1
+
+0-12 = -12
+solution mod 0
+
+88+90 = 178
+solution mod 1
+
+78+122 = 200
+solution mod 2
+
+0+46 = 46
+solution mod 0
+
+46+41 = 87
+solution mod 0
+
+87+20 = 107
+solution mod 1
+
+7+93 = 100
+solution mod 1
+
+0+70 = 70
+solution mod 0
+
+70-270 = -200
+solution mod 3
+
+0-77 = -77
+solution mod 0
+
+23+77 = 100
+solution mod 1
+
+0-36 = -36
+solution mod 0
+
+64-102 = -38
+solution mod 1
+
+62+238 = 300
+solution mod 3
+
+0+611 = 611
+solution mod 6
+
+11+42 = 53
+solution mod 0
+
+53-677 = -624
+solution mod 7
+
+76-76 = 0
+solution mod 1
+
+0-76 = -76
+solution mod 0
+
+24-584 = -560
+solution mod 6
+
+40-40 = 0
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-582 = -500
+solution mod 6
+
+0-62 = -62
+solution mod 0
+
+38-38 = 0
+solution mod 1
+
+0+888 = 888
+solution mod 8
+
+88-50 = 38
+solution mod 0
+
+38+21 = 59
+solution mod 0
+
+59-23 = 36
+solution mod 0
+
+36-581 = -545
+solution mod 6
+
+55-55 = 0
+solution mod 1
+
+0+60 = 60
+solution mod 0
+
+60-96 = -36
+solution mod 1
+
+64-94 = -30
+solution mod 1
+
+70-71 = -1
+solution mod 1
+
+99-29 = 70
+solution mod 0
+
+70+1 = 71
+solution mod 0
+
+71+55 = 126
+solution mod 1
+
+26-48 = -22
+solution mod 1
+
+78-19 = 59
+solution mod 0
+
+59+37 = 96
+solution mod 0
+
+96-96 = 0
+solution mod 1
+
+0-13 = -13
+solution mod 0
+
+87+421 = 508
+solution mod 5
+
+8-508 = -500
+solution mod 6
+
+0-11 = -11
+solution mod 0
+
+89+371 = 460
+solution mod 4
+
+60+11 = 71
+solution mod 0
+
+71-84 = -13
+solution mod 1
+
+87-93 = -6
+solution mod 1
+
+94-43 = 51
+solution mod 0
+
+51-74 = -23
+solution mod 1
+
+77+23 = 100
+solution mod 1
+
+0+81 = 81
+solution mod 0
+
+81+71 = 152
+solution mod 1
+
+52+49 = 101
+solution mod 1
+
+1-607 = -606
+solution mod 7
+
+94+24 = 118
+solution mod 1
+
+18-46 = -28
+solution mod 1
+
+72+58 = 130
+solution mod 1
+
+30+11 = 41
+solution mod 0
+
+41+1 = 42
+solution mod 0
+
+42-25 = 17
+solution mod 0
+
+17-61 = -44
+solution mod 1
+
+56-479 = -423
+solution mod 5
+
+77+296 = 373
+solution mod 3
+
+73-3 = 70
+solution mod 0
+
+70-70 = 0
+solution mod 1
+
+0-94 = -94
+solution mod 0
+
+6+56 = 62
+solution mod 0
+
+62-62 = 0
+solution mod 1
+
+0-41 = -41
+solution mod 0
+
+59+601 = 660
+solution mod 6
+
+60+40 = 100
+solution mod 1
+
+0-87 = -87
+solution mod 0
+
+13-174 = -161
+solution mod 2
+
+39+17 = 56
+solution mod 0
+
+56+44 = 100
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47+75 = 122
+solution mod 1
+
+22-22 = 0
+solution mod 1
+
+0-38 = -38
+solution mod 0
+
+62-92 = -30
+solution mod 1
+
+70+61 = 131
+solution mod 1
+
+31+75 = 106
+solution mod 1
+
+6-6 = 0
+solution mod 1
+
+0+72 = 72
+solution mod 0
+
+72-67 = 5
+solution mod 0
+
+5+95 = 100
+solution mod 1
+
+0-78 = -78
+solution mod 0
+
+22-22 = 0
+solution mod 1
+
+0-21 = -21
+solution mod 0
+
+79+460 = 539
+solution mod 5
+
+39+65 = 104
+solution mod 1
+
+4-652 = -648
+solution mod 7
+
+52+59 = 111
+solution mod 1
+
+11+28 = 39
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0+10 = 10
+solution mod 0
+
+10-744 = -734
+solution mod 8
+
+66-66 = 0
+solution mod 1
+
+0+38 = 38
+solution mod 0
+
+38-92 = -54
+solution mod 1
+
+46+350 = 396
+solution mod 3
+
+96-54 = 42
+solution mod 0
+
+42-86 = -44
+solution mod 1
+
+56+50 = 106
+solution mod 1
+
+6-11 = -5
+solution mod 1
+
+95-855 = -760
+solution mod 8
+
+40-19 = 21
+solution mod 0
+
+21-943 = -922
+solution mod 10
+
+78-18 = 60
+solution mod 0
+
+60+982 = 1042
+solution mod 10
+
+42+51 = 93
+solution mod 0
+
+93+707 = 800
+solution mod 8
+
+0-86 = -86
+solution mod 0
+
+14+58 = 72
+solution mod 0
+
+72-72 = 0
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96-78 = 18
+solution mod 0
+
+18+82 = 100
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94+6 = 100
+solution mod 1
+
+0-14 = -14
+solution mod 0
+
+86-6 = 80
+solution mod 0
+
+80-74 = 6
+solution mod 0
+
+6+1 = 7
+solution mod 0
+
+7+1 = 8
+solution mod 0
+
+8-8 = 0
+solution mod 1
+
+0-529 = -529
+solution mod 5
+
+71-71 = 0
+solution mod 1
+
+0+23 = 23
+solution mod 0
+
+23-51 = -28
+solution mod 1
+
+72+8 = 80
+solution mod 0
+
+80-80 = 0
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39-63 = -24
+solution mod 1
+
+76+76 = 152
+solution mod 1
+
+52-52 = 0
+solution mod 1
+
+0+341 = 341
+solution mod 3
+
+41+659 = 700
+solution mod 7
+
+0-215 = -215
+solution mod 2
+
+85+68 = 153
+solution mod 1
+
+53-96 = -43
+solution mod 1
+
+57-57 = 0
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82+18 = 100
+solution mod 1
+
+0+88 = 88
+solution mod 0
+
+88-22 = 66
+solution mod 0
+
+66+27 = 93
+solution mod 0
+
+93-48 = 45
+solution mod 0
+
+45+70 = 115
+solution mod 1
+
+15+30 = 45
+solution mod 0
+
+45-89 = -44
+solution mod 1
+
+56-60 = -4
+solution mod 1
+
+96+49 = 145
+solution mod 1
+
+45-55 = -10
+solution mod 1
+
+90+675 = 765
+solution mod 7
+
+65-517 = -452
+solution mod 5
+
+48-46 = 2
+solution mod 0
+
+2+98 = 100
+solution mod 1
+
+0-42 = -42
+solution mod 0
+
+58-791 = -733
+solution mod 8
+
+67-50 = 17
+solution mod 0
+
+17-17 = 0
+solution mod 1
+
+0+910 = 910
+solution mod 9
+
+10+601 = 611
+solution mod 6
+
+11-11 = 0
+solution mod 1
+
+0+52 = 52
+solution mod 0
+
+52+48 = 100
+solution mod 1
+
+0+62 = 62
+solution mod 0
+
+62-62 = 0
+solution mod 1
+
+0-20 = -20
+solution mod 0
+
+80+20 = 100
+solution mod 1
+
+0+53 = 53
+solution mod 0
+
+53-37 = 16
+solution mod 0
+
+16-16 = 0
+solution mod 1
+
+0+87 = 87
+solution mod 0
+
+87+76 = 163
+solution mod 1
+
+63+37 = 100
+solution mod 1
+
+0+97 = 97
+solution mod 0
+
+97+47 = 144
+solution mod 1
+
+44-67 = -23
+solution mod 1
+
+77+240 = 317
+solution mod 3
+
+17+83 = 100
+solution mod 1
+
+0+23 = 23
+solution mod 0
+
+23+66 = 89
+solution mod 0
+
+89-169 = -80
+solution mod 1
+
+20-20 = 0
+solution mod 1
+
+0+55 = 55
+solution mod 0
+
+55-855 = -800
+solution mod 9
+
+0+3 = 3
+solution mod 0
+
+3+73 = 76
+solution mod 0
+
+76+124 = 200
+solution mod 2
+
+0+89 = 89
+solution mod 0
+
+89+67 = 156
+solution mod 1
+
+56-6 = 50
+solution mod 0
+
+50-61 = -11
+solution mod 1
+
+89+14 = 103
+solution mod 1
+
+3+97 = 100
+solution mod 1
+
+0-63 = -63
+solution mod 0
+
+37-62 = -25
+solution mod 1
+
+75+676 = 751
+solution mod 7
+
+51-51 = 0
+solution mod 1
+
+0+18 = 18
+solution mod 0
+
+18-12 = 6
+solution mod 0
+
+6+94 = 100
+solution mod 1
+
+0+4 = 4
+solution mod 0
+
+4+24 = 28
+solution mod 0
+
+28-28 = 0
+solution mod 1
+
+0+17 = 17
+solution mod 0
+
+17-16 = 1
+solution mod 0
+
+1-82 = -81
+solution mod 1
+
+19+958 = 977
+solution mod 9
+
+77-18 = 59
+solution mod 0
+
+59+41 = 100
+solution mod 1
+
+0+41 = 41
+solution mod 0
+
+41-855 = -814
+solution mod 9
+
+86-86 = 0
+solution mod 1
+
+0+57 = 57
+solution mod 0
+
+57-83 = -26
+solution mod 1
+
+74-45 = 29
+solution mod 0
+
+29+27 = 56
+solution mod 0
+
+56+44 = 100
+solution mod 1
+
+0-43 = -43
+solution mod 0
+
+57-31 = 26
+solution mod 0
+
+26-426 = -400
+solution mod 5
+
+0+84 = 84
+solution mod 0
+
+84-96 = -12
+solution mod 1
+
+88-90 = -2
+solution mod 1
+
+98-16 = 82
+solution mod 0
+
+82-69 = 13
+solution mod 0
+
+13+58 = 71
+solution mod 0
+
+71+78 = 149
+solution mod 1
+
+49+89 = 138
+solution mod 1
+
+38-16 = 22
+solution mod 0
+
+22+47 = 69
+solution mod 0
+
+69+515 = 584
+solution mod 5
+
+84+64 = 148
+solution mod 1
+
+48-56 = -8
+solution mod 1
+
+92-92 = 0
+solution mod 1
+
+0-33 = -33
+solution mod 0
+
+67-67 = 0
+solution mod 1
+
+0-60 = -60
+solution mod 0
+
+40-40 = 0
+solution mod 1
+
+0-75 = -75
+solution mod 0
+
+25+75 = 100
+solution mod 1
+
+0-15 = -15
+solution mod 0
+
+85-29 = 56
+solution mod 0
+
+56+71 = 127
+solution mod 1
+
+27+40 = 67
+solution mod 0
+
+67-67 = 0
+solution mod 1
+
+0+69 = 69
+solution mod 0
+
+69-8 = 61
+solution mod 0
+
+61-61 = 0
+solution mod 1
+
+0-934 = -934
+solution mod 9
+
+66-36 = 30
+solution mod 0
+
+30+70 = 100
+solution mod 1
+
+0-83 = -83
+solution mod 0
+
+17+97 = 114
+solution mod 1
+
+14+32 = 46
+solution mod 0
+
+46-31 = 15
+solution mod 0
+
+15-45 = -30
+solution mod 1
+
+70-70 = 0
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68+80 = 148
+solution mod 1
+
+48+69 = 117
+solution mod 1
+
+17-1 = 16
+solution mod 0
+
+16+84 = 100
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94-94 = 0
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76+24 = 100
+solution mod 1
+
+0-10 = -10
+solution mod 0
+
+90-90 = 0
+solution mod 1
+
+0-21 = -21
+solution mod 0
+
+79+70 = 149
+solution mod 1
+
+49-59 = -10
+solution mod 1
+
+90-90 = 0
+solution mod 1
+
+0+45 = 45
+solution mod 0
+
+45+580 = 625
+solution mod 6
+
+25-25 = 0
+solution mod 1
+
+0+79 = 79
+solution mod 0
+
+79-79 = 0
+solution mod 1
+
+0-47 = -47
+solution mod 0
+
+53-497 = -444
+solution mod 5
+
+56+44 = 100
+solution mod 1
+
+0+6 = 6
+solution mod 0
+
+6-6 = 0
+solution mod 1
+
+0+86 = 86
+solution mod 0
+
+86+59 = 145
+solution mod 1
+
+45-45 = 0
+solution mod 1
+
+0-26 = -26
+solution mod 0
+
+74+936 = 1010
+solution mod 10
+
+10+90 = 100
+solution mod 1
+
+0+897 = 897
+solution mod 8
+
+97+198 = 295
+solution mod 2
+
+95-16 = 79
+solution mod 0
+
+79+21 = 100
+solution mod 1
+
+0+88 = 88
+solution mod 0
+
+88-67 = 21
+solution mod 0
+
+21-66 = -45
+solution mod 1
+
+55+845 = 900
+solution mod 9
+
+0+36 = 36
+solution mod 0
+
+36-86 = -50
+solution mod 1
+
+50-5 = 45
+solution mod 0
+
+45-945 = -900
+solution mod 10
+
+0-49 = -49
+solution mod 0
+
+51-40 = 11
+solution mod 0
+
+11-90 = -79
+solution mod 1
+
+21+879 = 900
+solution mod 9
+
+0+58 = 58
+solution mod 0
+
+58+84 = 142
+solution mod 1
+
+42-42 = 0
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+5 = 25
+solution mod 0
+
+25+37 = 62
+solution mod 0
+
+62-62 = 0
+solution mod 1
+
+0+58 = 58
+solution mod 0
+
+58+752 = 810
+solution mod 8
+
+10+90 = 100
+solution mod 1
+
+0-88 = -88
+solution mod 0
+
+12+988 = 1000
+solution mod 10
+
+0-88 = -88
+solution mod 0
+
+12+85 = 97
+solution mod 0
+
+97-97 = 0
+solution mod 1
+
+0-67 = -67
+solution mod 0
+
+33-933 = -900
+solution mod 10
+
+0+47 = 47
+solution mod 0
+
+47+3 = 50
+solution mod 0
+
+50+37 = 87
+solution mod 0
+
+87+50 = 137
+solution mod 1
+
+37+72 = 109
+solution mod 1
+
+9+85 = 94
+solution mod 0
+
+94-16 = 78
+solution mod 0
+
+78+48 = 126
+solution mod 1
+
+26-26 = 0
+solution mod 1
+
+0-734 = -734
+solution mod 7
+
+66+33 = 99
+solution mod 0
+
+99-59 = 40
+solution mod 0
+
+40+60 = 100
+solution mod 1
+
+0-46 = -46
+solution mod 0
+
+54+83 = 137
+solution mod 1
+
+37+55 = 92
+solution mod 0
+
+92+8 = 100
+solution mod 1
+
+0-53 = -53
+solution mod 0
+
+47+63 = 110
+solution mod 1
+
+10+19 = 29
+solution mod 0
+
+29+969 = 998
+solution mod 9
+
+98-50 = 48
+solution mod 0
+
+48+60 = 108
+solution mod 1
+
+8-12 = -4
+solution mod 1
+
+96-96 = 0
+solution mod 1
+
+0+66 = 66
+solution mod 0
+
+66-21 = 45
+solution mod 0
+
+45-94 = -49
+solution mod 1
+
+51-72 = -21
+solution mod 1
+
+79-31 = 48
+solution mod 0
+
+48+452 = 500
+solution mod 5
+
+0-1 = -1
+solution mod 0
+
+99-61 = 38
+solution mod 0
+
+38+24 = 62
+solution mod 0
+
+62+94 = 156
+solution mod 1
+
+56+10 = 66
+solution mod 0
+
+66+40 = 106
+solution mod 1
+
+6+56 = 62
+solution mod 0
+
+62-162 = -100
+solution mod 1
+
+0-29 = -29
+solution mod 0
+
+71+39 = 110
+solution mod 1
+
+10-910 = -900
+solution mod 10
+
+0+391 = 391
+solution mod 3
+
+91+84 = 175
+solution mod 1
+
+75+25 = 100
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28+21 = 49
+solution mod 0
+
+49+65 = 114
+solution mod 1
+
+14+7 = 21
+solution mod 0
+
+21-24 = -3
+solution mod 1
+
+97+1 = 98
+solution mod 0
+
+98-94 = 4
+solution mod 0
+
+4-234 = -230
+solution mod 3
+
+70+30 = 100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23-23 = 0
+solution mod 1
+
+0-94 = -94
+solution mod 0
+
+6+34 = 40
+solution mod 0
+
+40+931 = 971
+solution mod 9
+
+71-29 = 42
+solution mod 0
+
+42+57 = 99
+solution mod 0
+
+99-64 = 35
+solution mod 0
+
+35+65 = 100
+solution mod 1
+
+0-28 = -28
+solution mod 0
+
+72-56 = 16
+solution mod 0
+
+16+84 = 100
+solution mod 1
+
+0-23 = -23
+solution mod 0
+
+77-593 = -516
+solution mod 6
+
+84+82 = 166
+solution mod 1
+
+66+81 = 147
+solution mod 1
+
+47+53 = 100
+solution mod 1
+
+0-41 = -41
+solution mod 0
+
+59-19 = 40
+solution mod 0
+
+40+29 = 69
+solution mod 0
+
+69+17 = 86
+solution mod 0
+
+86-86 = 0
+solution mod 1
+
+0+55 = 55
+solution mod 0
+
+55-55 = 0
+solution mod 1
+
+0+86 = 86
+solution mod 0
+
+86+40 = 126
+solution mod 1
+
+26-24 = 2
+solution mod 0
+
+2+398 = 400
+solution mod 4
+
+0+75 = 75
+solution mod 0
+
+75-75 = 0
+solution mod 1
+
+0-516 = -516
+solution mod 5
+
+84-28 = 56
+solution mod 0
+
+56+62 = 118
+solution mod 1
+
+18+59 = 77
+solution mod 0
+
+77-68 = 9
+solution mod 0
+
+9-9 = 0
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31-66 = -35
+solution mod 1
+
+65-775 = -710
+solution mod 8
+
+90+10 = 100
+solution mod 1
+
+0+48 = 48
+solution mod 0
+
+48-15 = 33
+solution mod 0
+
+33-6 = 27
+solution mod 0
+
+27-364 = -337
+solution mod 4
+
+63-76 = -13
+solution mod 1
+
+87-13 = 74
+solution mod 0
+
+74+26 = 100
+solution mod 1
+
+0+85 = 85
+solution mod 0
+
+85-76 = 9
+solution mod 0
+
+9-74 = -65
+solution mod 1
+
+35-35 = 0
+solution mod 1
+
+0-86 = -86
+solution mod 0
+
+14+80 = 94
+solution mod 0
+
+94+6 = 100
+solution mod 1
+
+0-344 = -344
+solution mod 3
+
+56+83 = 139
+solution mod 1
+
+39+2 = 41
+solution mod 0
+
+41-1 = 40
+solution mod 0
+
+40-957 = -917
+solution mod 10
+
+83+22 = 105
+solution mod 1
+
+5+61 = 66
+solution mod 0
+
+66-28 = 38
+solution mod 0
+
+38-58 = -20
+solution mod 1
+
+80-37 = 43
+solution mod 0
+
+43+75 = 118
+solution mod 1
+
+18+82 = 100
+solution mod 1
+
+0-60 = -60
+solution mod 0
+
+40-640 = -600
+solution mod 7
+
+0+25 = 25
+solution mod 0
+
+25-25 = 0
+solution mod 1
+
+0+53 = 53
+solution mod 0
+
+53+47 = 100
+solution mod 1
+
+0-97 = -97
+solution mod 0
+
+3+24 = 27
+solution mod 0
+
+27+202 = 229
+solution mod 2
+
+29+71 = 100
+solution mod 1
+
+0-588 = -588
+solution mod 5
+
+12+157 = 169
+solution mod 1
+
+69-69 = 0
+solution mod 1
+
+0-42 = -42
+solution mod 0
+
+58+842 = 900
+solution mod 9
+
+0+95 = 95
+solution mod 0
+
+95-95 = 0
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98-798 = -700
+solution mod 8
+
+0-42 = -42
+solution mod 0
+
+58+45 = 103
+solution mod 1
+
+3-24 = -21
+solution mod 1
+
+79-79 = 0
+solution mod 1
+
+0-79 = -79
+solution mod 0
+
+21+79 = 100
+solution mod 1
+
+0-25 = -25
+solution mod 0
+
+75-95 = -20
+solution mod 1
+
+80-851 = -771
+solution mod 8
+
+29+55 = 84
+solution mod 0
+
+84-61 = 23
+solution mod 0
+
+23-39 = -16
+solution mod 1
+
+84+16 = 100
+solution mod 1
+
+0+28 = 28
+solution mod 0
+
+28-28 = 0
+solution mod 1
+
+0-97 = -97
+solution mod 0
+
+3+83 = 86
+solution mod 0
+
+86+14 = 100
+solution mod 1
+
+0-26 = -26
+solution mod 0
+
+74-74 = 0
+solution mod 1
+
+0+24 = 24
+solution mod 0
+
+24+45 = 69
+solution mod 0
+
+69+42 = 111
+solution mod 1
+
+11+89 = 100
+solution mod 1
+
+0+835 = 835
+solution mod 8
+
+35-35 = 0
+solution mod 1
+
+0+32 = 32
+solution mod 0
+
+32+70 = 102
+solution mod 1
+
+2+98 = 100
+solution mod 1
+
+0+81 = 81
+solution mod 0
+
+81+222 = 303
+solution mod 3
+
+3-939 = -936
+solution mod 10
+
+64-64 = 0
+solution mod 1
+
+0+29 = 29
+solution mod 0
+
+29+188 = 217
+solution mod 2
+
+17+9 = 26
+solution mod 0
+
+26-26 = 0
+solution mod 1
+
+0+42 = 42
+solution mod 0
+
+42-42 = 0
+solution mod 1
+
+0+65 = 65
+solution mod 0
+
+65-65 = 0
+solution mod 1
+
+0+78 = 78
+solution mod 0
+
+78-78 = 0
+solution mod 1
+
+0-11 = -11
+solution mod 0
+
+89+611 = 700
+solution mod 7
+
+0+15 = 15
+solution mod 0
+
+15+7 = 22
+solution mod 0
+
+22-95 = -73
+solution mod 1
+
+27-27 = 0
+solution mod 1
+
+0-861 = -861
+solution mod 8
+
+39+6 = 45
+solution mod 0
+
+45-95 = -50
+solution mod 1
+
+50-82 = -32
+solution mod 1
+
+68-68 = 0
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76+97 = 173
+solution mod 1
+
+73-904 = -831
+solution mod 9
+
+69-69 = 0
+solution mod 1
+
+0+558 = 558
+solution mod 5
+
+58-58 = 0
+solution mod 1
+
+0-34 = -34
+solution mod 0
+
+66+34 = 100
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0-37 = -37
+solution mod 0
+
+63-10 = 53
+solution mod 0
+
+53+447 = 500
+solution mod 5
+
+0-78 = -78
+solution mod 0
+
+22-22 = 0
+solution mod 1
+
+0+37 = 37
+solution mod 0
+
+37+50 = 87
+solution mod 0
+
+87+35 = 122
+solution mod 1
+
+22+78 = 100
+solution mod 1
+
+0-5 = -5
+solution mod 0
+
+95-718 = -623
+solution mod 7
+
+77+23 = 100
+solution mod 1
+
+0+30 = 30
+solution mod 0
+
+30-97 = -67
+solution mod 1
+
+33+67 = 100
+solution mod 1
+
+0+64 = 64
+solution mod 0
+
+64-24 = 40
+solution mod 0
+
+40-540 = -500
+solution mod 6
+
+0-85 = -85
+solution mod 0
+
+15+85 = 100
+solution mod 1
+
+0+116 = 116
+solution mod 1
+
+16-63 = -47
+solution mod 1
+
+53-53 = 0
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44-44 = 0
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-68 = 14
+solution mod 0
+
+14-68 = -54
+solution mod 1
+
+46-50 = -4
+solution mod 1
+
+96-96 = 0
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31+69 = 100
+solution mod 1
+
+0+74 = 74
+solution mod 0
+
+74+7 = 81
+solution mod 0
+
+81+76 = 157
+solution mod 1
+
+57-62 = -5
+solution mod 1
+
+95+5 = 100
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-94 = -12
+solution mod 1
+
+88-750 = -662
+solution mod 7
+
+38+81 = 119
+solution mod 1
+
+19+81 = 100
+solution mod 1
+
+0-42 = -42
+solution mod 0
+
+58+96 = 154
+solution mod 1
+
+54+38 = 92
+solution mod 0
+
+92-92 = 0
+solution mod 1
+
+0+696 = 696
+solution mod 6
+
+96-96 = 0
+solution mod 1
+
+0+639 = 639
+solution mod 6
+
+39+61 = 100
+solution mod 1
+
+0-17 = -17
+solution mod 0
+
+83+26 = 109
+solution mod 1
+
+9-9 = 0
+solution mod 1
+
+0-67 = -67
+solution mod 0
+
+33+8 = 41
+solution mod 0
+
+41-24 = 17
+solution mod 0
+
+17+22 = 39
+solution mod 0
+
+39+97 = 136
+solution mod 1
+
+36+79 = 115
+solution mod 1
+
+15-27 = -12
+solution mod 1
+
+88+57 = 145
+solution mod 1
+
+45+55 = 100
+solution mod 1
+
+0-38 = -38
+solution mod 0
+
+62+45 = 107
+solution mod 1
+
+7+38 = 45
+solution mod 0
+
+45-86 = -41
+solution mod 1
+
+59-59 = 0
+solution mod 1
+
+0-38 = -38
+solution mod 0
+
+62+13 = 75
+solution mod 0
+
+75-948 = -873
+solution mod 9
+
+27-3 = 24
+solution mod 0
+
+24+78 = 102
+solution mod 1
+
+2+69 = 71
+solution mod 0
+
+71+97 = 168
+solution mod 1
+
+68-68 = 0
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-50 = -48
+solution mod 1
+
+52-39 = 13
+solution mod 0
+
+13+34 = 47
+solution mod 0
+
+47+93 = 140
+solution mod 1
+
+40+61 = 101
+solution mod 1
+
+1-1 = 0
+solution mod 1
+
+0+411 = 411
+solution mod 4
+
+11-78 = -67
+solution mod 1
+
+33+32 = 65
+solution mod 0
+
+65-350 = -285
+solution mod 3
+
+15-84 = -69
+solution mod 1
+
+31+69 = 100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23+52 = 75
+solution mod 0
+
+75-75 = 0
+solution mod 1
+
+0+413 = 413
+solution mod 4
+
+13+7 = 20
+solution mod 0
+
+20-41 = -21
+solution mod 1
+
+79+754 = 833
+solution mod 8
+
+33+26 = 59
+solution mod 0
+
+59-473 = -414
+solution mod 5
+
+86+66 = 152
+solution mod 1
+
+52+12 = 64
+solution mod 0
+
+64-89 = -25
+solution mod 1
+
+75-375 = -300
+solution mod 4
+
+0+63 = 63
+solution mod 0
+
+63-40 = 23
+solution mod 0
+
+23+564 = 587
+solution mod 5
+
+87+13 = 100
+solution mod 1
+
+0+18 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0-792 = -792
+solution mod 7
+
+8+92 = 100
+solution mod 1
+
+0+66 = 66
+solution mod 0
+
+66-33 = 33
+solution mod 0
+
+33+67 = 100
+solution mod 1
+
+0-81 = -81
+solution mod 0
+
+19+81 = 100
+solution mod 1
+
+0+494 = 494
+solution mod 4
+
+94-19 = 75
+solution mod 0
+
+75+40 = 115
+solution mod 1
+
+15-17 = -2
+solution mod 1
+
+98-10 = 88
+solution mod 0
+
+88+12 = 100
+solution mod 1
+
+0-606 = -606
+solution mod 6
+
+94-94 = 0
+solution mod 1
+
+0-57 = -57
+solution mod 0
+
+43+26 = 69
+solution mod 0
+
+69-69 = 0
+solution mod 1
+
+0-30 = -30
+solution mod 0
+
+70+30 = 100
+solution mod 1
+
+0-85 = -85
+solution mod 0
+
+15+85 = 100
+solution mod 1
+
+0+273 = 273
+solution mod 2
+
+73-840 = -767
+solution mod 8
+
+33+62 = 95
+solution mod 0
+
+95+5 = 100
+solution mod 1
+
+0+36 = 36
+solution mod 0
+
+36-87 = -51
+solution mod 1
+
+49-626 = -577
+solution mod 6
+
+23+54 = 77
+solution mod 0
+
+77+23 = 100
+solution mod 1
+
+0-292 = -292
+solution mod 2
+
+8-67 = -59
+solution mod 1
+
+41+60 = 101
+solution mod 1
+
+1-401 = -400
+solution mod 5
+
+0-34 = -34
+solution mod 0
+
+66-66 = 0
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82+65 = 147
+solution mod 1
+
+47+853 = 900
+solution mod 9
+
+0-36 = -36
+solution mod 0
+
+64-70 = -6
+solution mod 1
+
+94-28 = 66
+solution mod 0
+
+66+134 = 200
+solution mod 2
+
+0-542 = -542
+solution mod 5
+
+58-4 = 54
+solution mod 0
+
+54-87 = -33
+solution mod 1
+
+67-67 = 0
+solution mod 1
+
+0-30 = -30
+solution mod 0
+
+70-70 = 0
+solution mod 1
+
+0-90 = -90
+solution mod 0
+
+10+21 = 31
+solution mod 0
+
+31-31 = 0
+solution mod 1
+
+0-785 = -785
+solution mod 7
+
+15-25 = -10
+solution mod 1
+
+90+10 = 100
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68+61 = 129
+solution mod 1
+
+29+60 = 89
+solution mod 0
+
+89-71 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0+45 = 45
+solution mod 0
+
+45-74 = -29
+solution mod 1
+
+71-79 = -8
+solution mod 1
+
+92-398 = -306
+solution mod 4
+
+94+6 = 100
+solution mod 1
+
+0+51 = 51
+solution mod 0
+
+51-51 = 0
+solution mod 1
+
+0-43 = -43
+solution mod 0
+
+57+43 = 100
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31-22 = 9
+solution mod 0
+
+9+749 = 758
+solution mod 7
+
+58+41 = 99
+solution mod 0
+
+99+359 = 458
+solution mod 4
+
+58+73 = 131
+solution mod 1
+
+31-24 = 7
+solution mod 0
+
+7+211 = 218
+solution mod 2
+
+18+382 = 400
+solution mod 4
+
+0-61 = -61
+solution mod 0
+
+39+6 = 45
+solution mod 0
+
+45+855 = 900
+solution mod 9
+
+0-383 = -383
+solution mod 3
+
+17-17 = 0
+solution mod 1
+
+0+86 = 86
+solution mod 0
+
+86-25 = 61
+solution mod 0
+
+61-3 = 58
+solution mod 0
+
+58-58 = 0
+solution mod 1
+
+0+39 = 39
+solution mod 0
+
+39+14 = 53
+solution mod 0
+
+53+72 = 125
+solution mod 1
+
+25+37 = 62
+solution mod 0
+
+62+52 = 114
+solution mod 1
+
+14-914 = -900
+solution mod 10
+
+0+3 = 3
+solution mod 0
+
+3+2 = 5
+solution mod 0
+
+5+57 = 62
+solution mod 0
+
+62-14 = 48
+solution mod 0
+
+48-554 = -506
+solution mod 6
+
+94-95 = -1
+solution mod 1
+
+99-93 = 6
+solution mod 0
+
+6+50 = 56
+solution mod 0
+
+56+61 = 117
+solution mod 1
+
+17-29 = -12
+solution mod 1
+
+88-888 = -800
+solution mod 9
+
+0+98 = 98
+solution mod 0
+
+98-81 = 17
+solution mod 0
+
+17-17 = 0
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71-88 = -17
+solution mod 1
+
+83+74 = 157
+solution mod 1
+
+57+43 = 100
+solution mod 1
+
+0+84 = 84
+solution mod 0
+
+84+4 = 88
+solution mod 0
+
+88-53 = 35
+solution mod 0
+
+35+97 = 132
+solution mod 1
+
+32-73 = -41
+solution mod 1
+
+59-7 = 52
+solution mod 0
+
+52+48 = 100
+solution mod 1
+
+0+98 = 98
+solution mod 0
+
+98-772 = -674
+solution mod 7
+
+26-67 = -41
+solution mod 1
+
+59-990 = -931
+solution mod 10
+
+69+31 = 100
+solution mod 1
+
+0+14 = 14
+solution mod 0
+
+14-18 = -4
+solution mod 1
+
+96-55 = 41
+solution mod 0
+
+41-3 = 38
+solution mod 0
+
+38-50 = -12
+solution mod 1
+
+88+70 = 158
+solution mod 1
+
+58-78 = -20
+solution mod 1
+
+80-97 = -17
+solution mod 1
+
+83+94 = 177
+solution mod 1
+
+77-241 = -164
+solution mod 2
+
+36+66 = 102
+solution mod 1
+
+2+22 = 24
+solution mod 0
+
+24-24 = 0
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31+69 = 100
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31+69 = 100
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94-94 = 0
+solution mod 1
+
+0+130 = 130
+solution mod 1
+
+30+564 = 594
+solution mod 5
+
+94-71 = 23
+solution mod 0
+
+23+707 = 730
+solution mod 7
+
+30-30 = 0
+solution mod 1
+
+0+530 = 530
+solution mod 5
+
+30+26 = 56
+solution mod 0
+
+56+26 = 82
+solution mod 0
+
+82+20 = 102
+solution mod 1
+
+2+582 = 584
+solution mod 5
+
+84+70 = 154
+solution mod 1
+
+54+435 = 489
+solution mod 4
+
+89+73 = 162
+solution mod 1
+
+62+734 = 796
+solution mod 7
+
+96-246 = -150
+solution mod 2
+
+50-630 = -580
+solution mod 6
+
+20+80 = 100
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82-38 = 44
+solution mod 0
+
+44+44 = 88
+solution mod 0
+
+88-88 = 0
+solution mod 1
+
+0+39 = 39
+solution mod 0
+
+39-39 = 0
+solution mod 1
+
+0-97 = -97
+solution mod 0
+
+3+97 = 100
+solution mod 1
+
+0-36 = -36
+solution mod 0
+
+64-964 = -900
+solution mod 10
+
+0+70 = 70
+solution mod 0
+
+70-70 = 0
+solution mod 1
+
+0-830 = -830
+solution mod 8
+
+70-77 = -7
+solution mod 1
+
+93-793 = -700
+solution mod 8
+
+0+81 = 81
+solution mod 0
+
+81+19 = 100
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94-671 = -577
+solution mod 6
+
+23-423 = -400
+solution mod 5
+
+0+453 = 453
+solution mod 4
+
+53+35 = 88
+solution mod 0
+
+88-88 = 0
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39+23 = 62
+solution mod 0
+
+62-21 = 41
+solution mod 0
+
+41+59 = 100
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20-12 = 8
+solution mod 0
+
+8-99 = -91
+solution mod 1
+
+9-9 = 0
+solution mod 1
+
+0+5 = 5
+solution mod 0
+
+5-5 = 0
+solution mod 1
+
+0+702 = 702
+solution mod 7
+
+2+90 = 92
+solution mod 0
+
+92+8 = 100
+solution mod 1
+
+0+489 = 489
+solution mod 4
+
+89+48 = 137
+solution mod 1
+
+37+63 = 100
+solution mod 1
+
+0-420 = -420
+solution mod 4
+
+80-78 = 2
+solution mod 0
+
+2+247 = 249
+solution mod 2
+
+49+51 = 100
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16-63 = -47
+solution mod 1
+
+53+47 = 100
+solution mod 1
+
+0+57 = 57
+solution mod 0
+
+57-4 = 53
+solution mod 0
+
+53+366 = 419
+solution mod 4
+
+19-15 = 4
+solution mod 0
+
+4-59 = -55
+solution mod 1
+
+45-45 = 0
+solution mod 1
+
+0-888 = -888
+solution mod 8
+
+12+837 = 849
+solution mod 8
+
+49+5 = 54
+solution mod 0
+
+54-54 = 0
+solution mod 1
+
+0+85 = 85
+solution mod 0
+
+85+29 = 114
+solution mod 1
+
+14+87 = 101
+solution mod 1
+
+1+3 = 4
+solution mod 0
+
+4+96 = 100
+solution mod 1
+
+0-55 = -55
+solution mod 0
+
+45-79 = -34
+solution mod 1
+
+66-355 = -289
+solution mod 3
+
+11+66 = 77
+solution mod 0
+
+77-92 = -15
+solution mod 1
+
+85+79 = 164
+solution mod 1
+
+64-97 = -33
+solution mod 1
+
+67-43 = 24
+solution mod 0
+
+24+76 = 100
+solution mod 1
+
+0+32 = 32
+solution mod 0
+
+32+664 = 696
+solution mod 6
+
+96+15 = 111
+solution mod 1
+
+11-11 = 0
+solution mod 1
+
+0+575 = 575
+solution mod 5
+
+75+25 = 100
+solution mod 1
+
+0-308 = -308
+solution mod 3
+
+92+31 = 123
+solution mod 1
+
+23+57 = 80
+solution mod 0
+
+80+94 = 174
+solution mod 1
+
+74-89 = -15
+solution mod 1
+
+85+40 = 125
+solution mod 1
+
+25-573 = -548
+solution mod 6
+
+52+48 = 100
+solution mod 1
+
+0-4 = -4
+solution mod 0
+
+96-14 = 82
+solution mod 0
+
+82+705 = 787
+solution mod 7
+
+87+64 = 151
+solution mod 1
+
+51-378 = -327
+solution mod 4
+
+73-73 = 0
+solution mod 1
+
+0-12 = -12
+solution mod 0
+
+88+12 = 100
+solution mod 1
+
+0+6 = 6
+solution mod 0
+
+6+293 = 299
+solution mod 2
+
+99+88 = 187
+solution mod 1
+
+87+13 = 100
+solution mod 1
+
+0+53 = 53
+solution mod 0
+
+53-607 = -554
+solution mod 6
+
+46-40 = 6
+solution mod 0
+
+6-6 = 0
+solution mod 1
+
+0-57 = -57
+solution mod 0
+
+43+72 = 115
+solution mod 1
+
+15+56 = 71
+solution mod 0
+
+71+712 = 783
+solution mod 7
+
+83-38 = 45
+solution mod 0
+
+45+264 = 309
+solution mod 3
+
+9-9 = 0
+solution mod 1
+
+0+47 = 47
+solution mod 0
+
+47-31 = 16
+solution mod 0
+
+16+15 = 31
+solution mod 0
+
+31+169 = 200
+solution mod 2
+
+0+20 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+18 = 18
+solution mod 0
+
+18+88 = 106
+solution mod 1
+
+6+744 = 750
+solution mod 7
+
+50+334 = 384
+solution mod 3
+
+84-48 = 36
+solution mod 0
+
+36-36 = 0
+solution mod 1
+
+0-11 = -11
+solution mod 0
+
+89+411 = 500
+solution mod 5
+
+0+34 = 34
+solution mod 0
+
+34-62 = -28
+solution mod 1
+
+72-59 = 13
+solution mod 0
+
+13+5 = 18
+solution mod 0
+
+18+37 = 55
+solution mod 0
+
+55-48 = 7
+solution mod 0
+
+7+93 = 100
+solution mod 1
+
+0+69 = 69
+solution mod 0
+
+69-43 = 26
+solution mod 0
+
+26-26 = 0
+solution mod 1
+
+0-67 = -67
+solution mod 0
+
+33+48 = 81
+solution mod 0
+
+81-81 = 0
+solution mod 1
+
+0+49 = 49
+solution mod 0
+
+49-896 = -847
+solution mod 9
+
+53+47 = 100
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-91 = -9
+solution mod 1
+
+91+9 = 100
+solution mod 1
+
+0+1 = 1
+solution mod 0
+
+1-99 = -98
+solution mod 1
+
+2+96 = 98
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0-95 = -95
+solution mod 0
+
+5+46 = 51
+solution mod 0
+
+51+198 = 249
+solution mod 2
+
+49+51 = 100
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-2 = 0
+solution mod 1
+
+0+80 = 80
+solution mod 0
+
+80+20 = 100
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39+54 = 93
+solution mod 0
+
+93-47 = 46
+solution mod 0
+
+46+54 = 100
+solution mod 1
+
+0-9 = -9
+solution mod 0
+
+91+62 = 153
+solution mod 1
+
+53+9 = 62
+solution mod 0
+
+62-64 = -2
+solution mod 1
+
+98-6 = 92
+solution mod 0
+
+92+37 = 129
+solution mod 1
+
+29+71 = 100
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82-690 = -608
+solution mod 7
+
+92-33 = 59
+solution mod 0
+
+59+41 = 100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23-58 = -35
+solution mod 1
+
+65-24 = 41
+solution mod 0
+
+41+59 = 100
+solution mod 1
+
+0-21 = -21
+solution mod 0
+
+79+62 = 141
+solution mod 1
+
+41-41 = 0
+solution mod 1
+
+0+124 = 124
+solution mod 1
+
+24-46 = -22
+solution mod 1
+
+78+857 = 935
+solution mod 9
+
+35+1 = 36
+solution mod 0
+
+36-44 = -8
+solution mod 1
+
+92-192 = -100
+solution mod 1
+
+0+11 = 11
+solution mod 0
+
+11-87 = -76
+solution mod 1
+
+24+471 = 495
+solution mod 4
+
+95-95 = 0
+solution mod 1
+
+0+33 = 33
+solution mod 0
+
+33-84 = -51
+solution mod 1
+
+49-10 = 39
+solution mod 0
+
+39-11 = 28
+solution mod 0
+
+28+36 = 64
+solution mod 0
+
+64+36 = 100
+solution mod 1
+
+0+19 = 19
+solution mod 0
+
+19-319 = -300
+solution mod 4
+
+0-79 = -79
+solution mod 0
+
+21-21 = 0
+solution mod 1
+
+0-51 = -51
+solution mod 0
+
+49-49 = 0
+solution mod 1
+
+0-52 = -52
+solution mod 0
+
+48+57 = 105
+solution mod 1
+
+5-51 = -46
+solution mod 1
+
+54-50 = 4
+solution mod 0
+
+4-99 = -95
+solution mod 1
+
+5-19 = -14
+solution mod 1
+
+86+614 = 700
+solution mod 7
+
+0-48 = -48
+solution mod 0
+
+52-52 = 0
+solution mod 1
+
+0-23 = -23
+solution mod 0
+
+77-82 = -5
+solution mod 1
+
+95+39 = 134
+solution mod 1
+
+34-34 = 0
+solution mod 1
+
+0+938 = 938
+solution mod 9
+
+38+20 = 58
+solution mod 0
+
+58-258 = -200
+solution mod 3
+
+0-48 = -48
+solution mod 0
+
+52-19 = 33
+solution mod 0
+
+33-33 = 0
+solution mod 1
+
+0-44 = -44
+solution mod 0
+
+56-98 = -42
+solution mod 1
+
+58-98 = -40
+solution mod 1
+
+60-760 = -700
+solution mod 8
+
+0-73 = -73
+solution mod 0
+
+27-1 = 26
+solution mod 0
+
+26+74 = 100
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31-386 = -355
+solution mod 4
+
+45+76 = 121
+solution mod 1
+
+21+20 = 41
+solution mod 0
+
+41+59 = 100
+solution mod 1
+
+0-940 = -940
+solution mod 9
+
+60-870 = -810
+solution mod 9
+
+90+9 = 99
+solution mod 0
+
+99+23 = 122
+solution mod 1
+
+22-222 = -200
+solution mod 3
+
+0-21 = -21
+solution mod 0
+
+79-88 = -9
+solution mod 1
+
+91+109 = 200
+solution mod 2
+
+0-77 = -77
+solution mod 0
+
+23-23 = 0
+solution mod 1
+
+0+13 = 13
+solution mod 0
+
+13-43 = -30
+solution mod 1
+
+70+92 = 162
+solution mod 1
+
+62+14 = 76
+solution mod 0
+
+76+76 = 152
+solution mod 1
+
+52+35 = 87
+solution mod 0
+
+87+13 = 100
+solution mod 1
+
+0+12 = 12
+solution mod 0
+
+12+88 = 100
+solution mod 1
+
+0+940 = 940
+solution mod 9
+
+40+60 = 100
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+32 = 128
+solution mod 1
+
+28+47 = 75
+solution mod 0
+
+75+25 = 100
+solution mod 1
+
+0-27 = -27
+solution mod 0
+
+73+54 = 127
+solution mod 1
+
+27-13 = 14
+solution mod 0
+
+14+186 = 200
+solution mod 2
+
+0+96 = 96
+solution mod 0
+
+96+4 = 100
+solution mod 1
+
+0-584 = -584
+solution mod 5
+
+16+84 = 100
+solution mod 1
+
+0-824 = -824
+solution mod 8
+
+76+69 = 145
+solution mod 1
+
+45-45 = 0
+solution mod 1
+
+0-82 = -82
+solution mod 0
+
+18-165 = -147
+solution mod 2
+
+53+11 = 64
+solution mod 0
+
+64-36 = 28
+solution mod 0
+
+28+278 = 306
+solution mod 3
+
+6+94 = 100
+solution mod 1
+
+0+88 = 88
+solution mod 0
+
+88+912 = 1000
+solution mod 10
+
+0-36 = -36
+solution mod 0
+
+64+27 = 91
+solution mod 0
+
+91-56 = 35
+solution mod 0
+
+35+11 = 46
+solution mod 0
+
+46-446 = -400
+solution mod 5
+
+0+46 = 46
+solution mod 0
+
+46-18 = 28
+solution mod 0
+
+28+72 = 100
+solution mod 1
+
+0-46 = -46
+solution mod 0
+
+54-62 = -8
+solution mod 1
+
+92+91 = 183
+solution mod 1
+
+83-38 = 45
+solution mod 0
+
+45-45 = 0
+solution mod 1
+
+0+762 = 762
+solution mod 7
+
+62+54 = 116
+solution mod 1
+
+16+384 = 400
+solution mod 4
+
+0+12 = 12
+solution mod 0
+
+12-12 = 0
+solution mod 1
+
+0-498 = -498
+solution mod 4
+
+2-602 = -600
+solution mod 7
+
+0-98 = -98
+solution mod 0
+
+2-102 = -100
+solution mod 1
+
+0-89 = -89
+solution mod 0
+
+11+4 = 15
+solution mod 0
+
+15+650 = 665
+solution mod 6
+
+65-76 = -11
+solution mod 1
+
+89+19 = 108
+solution mod 1
+
+8-35 = -27
+solution mod 1
+
+73+497 = 570
+solution mod 5
+
+70-85 = -15
+solution mod 1
+
+85-22 = 63
+solution mod 0
+
+63-15 = 48
+solution mod 0
+
+48+688 = 736
+solution mod 7
+
+36+39 = 75
+solution mod 0
+
+75-75 = 0
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16+53 = 69
+solution mod 0
+
+69+79 = 148
+solution mod 1
+
+48-24 = 24
+solution mod 0
+
+24-24 = 0
+solution mod 1
+
+0-89 = -89
+solution mod 0
+
+11+307 = 318
+solution mod 3
+
+18+79 = 97
+solution mod 0
+
+97-47 = 50
+solution mod 0
+
+50+41 = 91
+solution mod 0
+
+91+58 = 149
+solution mod 1
+
+49+95 = 144
+solution mod 1
+
+44+18 = 62
+solution mod 0
+
+62-14 = 48
+solution mod 0
+
+48+52 = 100
+solution mod 1
+
+0-36 = -36
+solution mod 0
+
+64-52 = 12
+solution mod 0
+
+12+94 = 106
+solution mod 1
+
+6-49 = -43
+solution mod 1
+
+57+7 = 64
+solution mod 0
+
+64-68 = -4
+solution mod 1
+
+96+4 = 100
+solution mod 1
+
+0+38 = 38
+solution mod 0
+
+38+60 = 98
+solution mod 0
+
+98+31 = 129
+solution mod 1
+
+29+6 = 35
+solution mod 0
+
+35+18 = 53
+solution mod 0
+
+53+75 = 128
+solution mod 1
+
+28-42 = -14
+solution mod 1
+
+86-57 = 29
+solution mod 0
+
+29+871 = 900
+solution mod 9
+
+0-920 = -920
+solution mod 9
+
+80-940 = -860
+solution mod 9
+
+40+32 = 72
+solution mod 0
+
+72-99 = -27
+solution mod 1
+
+73-73 = 0
+solution mod 1
+
+0-28 = -28
+solution mod 0
+
+72+52 = 124
+solution mod 1
+
+24+44 = 68
+solution mod 0
+
+68+35 = 103
+solution mod 1
+
+3+67 = 70
+solution mod 0
+
+70+30 = 100
+solution mod 1
+
+0+24 = 24
+solution mod 0
+
+24-805 = -781
+solution mod 8
+
+19-18 = 1
+solution mod 0
+
+1+81 = 82
+solution mod 0
+
+82-73 = 9
+solution mod 0
+
+9-9 = 0
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2+126 = 128
+solution mod 1
+
+28+87 = 115
+solution mod 1
+
+15+85 = 100
+solution mod 1
+
+0+9 = 9
+solution mod 0
+
+9-9 = 0
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76+70 = 146
+solution mod 1
+
+46+92 = 138
+solution mod 1
+
+38-554 = -516
+solution mod 6
+
+84-32 = 52
+solution mod 0
+
+52+54 = 106
+solution mod 1
+
+6-6 = 0
+solution mod 1
+
+0-578 = -578
+solution mod 5
+
+22-11 = 11
+solution mod 0
+
+11-33 = -22
+solution mod 1
+
+78+636 = 714
+solution mod 7
+
+14-58 = -44
+solution mod 1
+
+56+50 = 106
+solution mod 1
+
+6+1 = 7
+solution mod 0
+
+7-7 = 0
+solution mod 1
+
+0-66 = -66
+solution mod 0
+
+34+89 = 123
+solution mod 1
+
+23+77 = 100
+solution mod 1
+
+0-64 = -64
+solution mod 0
+
+36+371 = 407
+solution mod 4
+
+7-7 = 0
+solution mod 1
+
+0-58 = -58
+solution mod 0
+
+42-12 = 30
+solution mod 0
+
+30-30 = 0
+solution mod 1
+
+0-19 = -19
+solution mod 0
+
+81+56 = 137
+solution mod 1
+
+37+663 = 700
+solution mod 7
+
+0+26 = 26
+solution mod 0
+
+26-79 = -53
+solution mod 1
+
+47+23 = 70
+solution mod 0
+
+70-39 = 31
+solution mod 0
+
+31-64 = -33
+solution mod 1
+
+67-97 = -30
+solution mod 1
+
+70+32 = 102
+solution mod 1
+
+2+598 = 600
+solution mod 6
+
+0+98 = 98
+solution mod 0
+
+98+302 = 400
+solution mod 4
+
+0+77 = 77
+solution mod 0
+
+77-54 = 23
+solution mod 0
+
+23+47 = 70
+solution mod 0
+
+70-70 = 0
+solution mod 1
+
+0+43 = 43
+solution mod 0
+
+43-62 = -19
+solution mod 1
+
+81-81 = 0
+solution mod 1
+
+0+75 = 75
+solution mod 0
+
+75+80 = 155
+solution mod 1
+
+55-55 = 0
+solution mod 1
+
+0+19 = 19
+solution mod 0
+
+19+96 = 115
+solution mod 1
+
+15+85 = 100
+solution mod 1
+
+0-44 = -44
+solution mod 0
+
+56-8 = 48
+solution mod 0
+
+48-49 = -1
+solution mod 1
+
+99+1 = 100
+solution mod 1
+
+0-31 = -31
+solution mod 0
+
+69+67 = 136
+solution mod 1
+
+36-15 = 21
+solution mod 0
+
+21-234 = -213
+solution mod 3
+
+87+20 = 107
+solution mod 1
+
+7-167 = -160
+solution mod 2
+
+40-40 = 0
+solution mod 1
+
+0-948 = -948
+solution mod 9
+
+52-52 = 0
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+916 = 916
+solution mod 9
+
+16-45 = -29
+solution mod 1
+
+71+29 = 100
+solution mod 1
+
+0+22 = 22
+solution mod 0
+
+22+51 = 73
+solution mod 0
+
+73-128 = -55
+solution mod 1
+
+45+39 = 84
+solution mod 0
+
+84+78 = 162
+solution mod 1
+
+62+38 = 100
+solution mod 1
+
+0+3 = 3
+solution mod 0
+
+3-912 = -909
+solution mod 10
+
+91+69 = 160
+solution mod 1
+
+60-70 = -10
+solution mod 1
+
+90-5 = 85
+solution mod 0
+
+85-519 = -434
+solution mod 5
+
+66+234 = 300
+solution mod 3
+
+0-13 = -13
+solution mod 0
+
+87-27 = 60
+solution mod 0
+
+60-64 = -4
+solution mod 1
+
+96-86 = 10
+solution mod 0
+
+10+48 = 58
+solution mod 0
+
+58+84 = 142
+solution mod 1
+
+42-542 = -500
+solution mod 6
+
+0-97 = -97
+solution mod 0
+
+3-3 = 0
+solution mod 1
+
+0-71 = -71
+solution mod 0
+
+29-24 = 5
+solution mod 0
+
+5-7 = -2
+solution mod 1
+
+98+49 = 147
+solution mod 1
+
+47+240 = 287
+solution mod 2
+
+87+13 = 100
+solution mod 1
+
+0+903 = 903
+solution mod 9
+
+3-95 = -92
+solution mod 1
+
+8+92 = 100
+solution mod 1
+
+0-2 = -2
+solution mod 0
+
+98-29 = 69
+solution mod 0
+
+69+20 = 89
+solution mod 0
+
+89+42 = 131
+solution mod 1
+
+31-731 = -700
+solution mod 8
+
+0-79 = -79
+solution mod 0
+
+21+38 = 59
+solution mod 0
+
+59+41 = 100
+solution mod 1
+
+0-932 = -932
+solution mod 9
+
+68-225 = -157
+solution mod 2
+
+43+48 = 91
+solution mod 0
+
+91+76 = 167
+solution mod 1
+
+67-584 = -517
+solution mod 6
+
+83+49 = 132
+solution mod 1
+
+32-49 = -17
+solution mod 1
+
+83-86 = -3
+solution mod 1
+
+97-97 = 0
+solution mod 1
+
+0+71 = 71
+solution mod 0
+
+71-290 = -219
+solution mod 3
+
+81+19 = 100
+solution mod 1
+
+0+158 = 158
+solution mod 1
+
+58-958 = -900
+solution mod 10
+
+0+8 = 8
+solution mod 0
+
+8-308 = -300
+solution mod 4
+
+0+289 = 289
+solution mod 2
+
+89-36 = 53
+solution mod 0
+
+53+47 = 100
+solution mod 1
+
+0-60 = -60
+solution mod 0
+
+40-940 = -900
+solution mod 10
+
+0+63 = 63
+solution mod 0
+
+63+37 = 100
+solution mod 1
+
+0+67 = 67
+solution mod 0
+
+67+89 = 156
+solution mod 1
+
+56-19 = 37
+solution mod 0
+
+37+81 = 118
+solution mod 1
+
+18-167 = -149
+solution mod 2
+
+51-480 = -429
+solution mod 5
+
+71-98 = -27
+solution mod 1
+
+73+58 = 131
+solution mod 1
+
+31-64 = -33
+solution mod 1
+
+67+86 = 153
+solution mod 1
+
+53-53 = 0
+solution mod 1
+
+0-40 = -40
+solution mod 0
+
+60+17 = 77
+solution mod 0
+
+77+8 = 85
+solution mod 0
+
+85+29 = 114
+solution mod 1
+
+14-14 = 0
+solution mod 1
+
+0-52 = -52
+solution mod 0
+
+48-48 = 0
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-2 = 0
+solution mod 1
+
+0+85 = 85
+solution mod 0
+
+85+65 = 150
+solution mod 1
+
+50-50 = 0
+solution mod 1
+
+0-61 = -61
+solution mod 0
+
+39+92 = 131
+solution mod 1
+
+31+369 = 400
+solution mod 4
+
+0-56 = -56
+solution mod 0
+
+44+26 = 70
+solution mod 0
+
+70+16 = 86
+solution mod 0
+
+86-28 = 58
+solution mod 0
+
+58+11 = 69
+solution mod 0
+
+69+48 = 117
+solution mod 1
+
+17-43 = -26
+solution mod 1
+
+74-632 = -558
+solution mod 6
+
+42+89 = 131
+solution mod 1
+
+31-79 = -48
+solution mod 1
+
+52+1 = 53
+solution mod 0
+
+53+204 = 257
+solution mod 2
+
+57+26 = 83
+solution mod 0
+
+83+99 = 182
+solution mod 1
+
+82-82 = 0
+solution mod 1
+
+0+87 = 87
+solution mod 0
+
+87-87 = 0
+solution mod 1
+
+0+99 = 99
+solution mod 0
+
+99+252 = 351
+solution mod 3
+
+51-14 = 37
+solution mod 0
+
+37+66 = 103
+solution mod 1
+
+3-84 = -81
+solution mod 1
+
+19+81 = 100
+solution mod 1
+
+0+64 = 64
+solution mod 0
+
+64+754 = 818
+solution mod 8
+
+18+25 = 43
+solution mod 0
+
+43-45 = -2
+solution mod 1
+
+98+2 = 100
+solution mod 1
+
+0+879 = 879
+solution mod 8
+
+79-36 = 43
+solution mod 0
+
+43+43 = 86
+solution mod 0
+
+86+254 = 340
+solution mod 3
+
+40-40 = 0
+solution mod 1
+
+0+231 = 231
+solution mod 2
+
+31-27 = 4
+solution mod 0
+
+4-14 = -10
+solution mod 1
+
+90-9 = 81
+solution mod 0
+
+81+23 = 104
+solution mod 1
+
+4-4 = 0
+solution mod 1
+
+0+76 = 76
+solution mod 0
+
+76+325 = 401
+solution mod 4
+
+1+99 = 100
+solution mod 1
+
+0-56 = -56
+solution mod 0
+
+44-33 = 11
+solution mod 0
+
+11+17 = 28
+solution mod 0
+
+28+98 = 126
+solution mod 1
+
+26+82 = 108
+solution mod 1
+
+8+92 = 100
+solution mod 1
+
+0+59 = 59
+solution mod 0
+
+59+703 = 762
+solution mod 7
+
+62-46 = 16
+solution mod 0
+
+16-10 = 6
+solution mod 0
+
+6+94 = 100
+solution mod 1
+
+0-75 = -75
+solution mod 0
+
+25+75 = 100
+solution mod 1
+
+0-71 = -71
+solution mod 0
+
+29+95 = 124
+solution mod 1
+
+24+76 = 100
+solution mod 1
+
+0+20 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16+944 = 960
+solution mod 9
+
+60-80 = -20
+solution mod 1
+
+80+75 = 155
+solution mod 1
+
+55-60 = -5
+solution mod 1
+
+95-14 = 81
+solution mod 0
+
+81-369 = -288
+solution mod 3
+
+12-96 = -84
+solution mod 1
+
+16+64 = 80
+solution mod 0
+
+80+20 = 100
+solution mod 1
+
+0-36 = -36
+solution mod 0
+
+64+171 = 235
+solution mod 2
+
+35-35 = 0
+solution mod 1
+
+0+77 = 77
+solution mod 0
+
+77-77 = 0
+solution mod 1
+
+0+6 = 6
+solution mod 0
+
+6+494 = 500
+solution mod 5
+
+0-88 = -88
+solution mod 0
+
+12+6 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0-73 = -73
+solution mod 0
+
+27-727 = -700
+solution mod 8
+
+0+257 = 257
+solution mod 2
+
+57+3 = 60
+solution mod 0
+
+60+3 = 63
+solution mod 0
+
+63-71 = -8
+solution mod 1
+
+92+47 = 139
+solution mod 1
+
+39-637 = -598
+solution mod 6
+
+2-2 = 0
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95+78 = 173
+solution mod 1
+
+73+40 = 113
+solution mod 1
+
+13+81 = 94
+solution mod 0
+
+94+73 = 167
+solution mod 1
+
+67+33 = 100
+solution mod 1
+
+0-70 = -70
+solution mod 0
+
+30+82 = 112
+solution mod 1
+
+12+477 = 489
+solution mod 4
+
+89-89 = 0
+solution mod 1
+
+0+246 = 246
+solution mod 2
+
+46+68 = 114
+solution mod 1
+
+14+86 = 100
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68+18 = 86
+solution mod 0
+
+86+49 = 135
+solution mod 1
+
+35+77 = 112
+solution mod 1
+
+12+88 = 100
+solution mod 1
+
+0+49 = 49
+solution mod 0
+
+49+23 = 72
+solution mod 0
+
+72+96 = 168
+solution mod 1
+
+68-67 = 1
+solution mod 0
+
+1-1 = 0
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7-9 = -2
+solution mod 1
+
+98-68 = 30
+solution mod 0
+
+30-87 = -57
+solution mod 1
+
+43+29 = 72
+solution mod 0
+
+72-46 = 26
+solution mod 0
+
+26+74 = 100
+solution mod 1
+
+0+55 = 55
+solution mod 0
+
+55+45 = 100
+solution mod 1
+
+0+99 = 99
+solution mod 0
+
+99+123 = 222
+solution mod 2
+
+22-22 = 0
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28+72 = 100
+solution mod 1
+
+0+89 = 89
+solution mod 0
+
+89+64 = 153
+solution mod 1
+
+53+66 = 119
+solution mod 1
+
+19-19 = 0
+solution mod 1
+
+0+98 = 98
+solution mod 0
+
+98+2 = 100
+solution mod 1
+
+0+7 = 7
+solution mod 0
+
+7+80 = 87
+solution mod 0
+
+87+259 = 346
+solution mod 3
+
+46+25 = 71
+solution mod 0
+
+71-48 = 23
+solution mod 0
+
+23-15 = 8
+solution mod 0
+
+8-11 = -3
+solution mod 1
+
+97+87 = 184
+solution mod 1
+
+84-32 = 52
+solution mod 0
+
+52-75 = -23
+solution mod 1
+
+77-49 = 28
+solution mod 0
+
+28-38 = -10
+solution mod 1
+
+90+10 = 100
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-10 = -8
+solution mod 1
+
+92-92 = 0
+solution mod 1
+
+0-743 = -743
+solution mod 7
+
+57+638 = 695
+solution mod 6
+
+95-39 = 56
+solution mod 0
+
+56+42 = 98
+solution mod 0
+
+98+723 = 821
+solution mod 8
+
+21-661 = -640
+solution mod 7
+
+60-21 = 39
+solution mod 0
+
+39+581 = 620
+solution mod 6
+
+20+93 = 113
+solution mod 1
+
+13+187 = 200
+solution mod 2
+
+0-783 = -783
+solution mod 7
+
+17-835 = -818
+solution mod 9
+
+82+83 = 165
+solution mod 1
+
+65+835 = 900
+solution mod 9
+
+0-98 = -98
+solution mod 0
+
+2+35 = 37
+solution mod 0
+
+37-49 = -12
+solution mod 1
+
+88+916 = 1004
+solution mod 10
+
+4-44 = -40
+solution mod 1
+
+60+640 = 700
+solution mod 7
+
+0-84 = -84
+solution mod 0
+
+16+26 = 42
+solution mod 0
+
+42-42 = 0
+solution mod 1
+
+0-834 = -834
+solution mod 8
+
+66+34 = 100
+solution mod 1
+
+0-14 = -14
+solution mod 0
+
+86+60 = 146
+solution mod 1
+
+46-55 = -9
+solution mod 1
+
+91-91 = 0
+solution mod 1
+
+0-15 = -15
+solution mod 0
+
+85+34 = 119
+solution mod 1
+
+19-945 = -926
+solution mod 10
+
+74-15 = 59
+solution mod 0
+
+59-513 = -454
+solution mod 5
+
+46-46 = 0
+solution mod 1
+
+0+52 = 52
+solution mod 0
+
+52+648 = 700
+solution mod 7
+
+0+30 = 30
+solution mod 0
+
+30+70 = 100
+solution mod 1
+
+0-864 = -864
+solution mod 8
+
+36+265 = 301
+solution mod 3
+
+1+83 = 84
+solution mod 0
+
+84-702 = -618
+solution mod 7
+
+82+92 = 174
+solution mod 1
+
+74+8 = 82
+solution mod 0
+
+82+58 = 140
+solution mod 1
+
+40-14 = 26
+solution mod 0
+
+26+564 = 590
+solution mod 5
+
+90+81 = 171
+solution mod 1
+
+71+29 = 100
+solution mod 1
+
+0-26 = -26
+solution mod 0
+
+74-1 = 73
+solution mod 0
+
+73-990 = -917
+solution mod 10
+
+83+517 = 600
+solution mod 6
+
+0-14 = -14
+solution mod 0
+
+86-528 = -442
+solution mod 5
+
+58-97 = -39
+solution mod 1
+
+61+86 = 147
+solution mod 1
+
+47-47 = 0
+solution mod 1
+
+0+765 = 765
+solution mod 7
+
+65-69 = -4
+solution mod 1
+
+96+99 = 195
+solution mod 1
+
+95+35 = 130
+solution mod 1
+
+30+70 = 100
+solution mod 1
+
+0+92 = 92
+solution mod 0
+
+92-606 = -514
+solution mod 6
+
+86-131 = -45
+solution mod 1
+
+55-20 = 35
+solution mod 0
+
+35-35 = 0
+solution mod 1
+
+0-9 = -9
+solution mod 0
+
+91-91 = 0
+solution mod 1
+
+0+2 = 2
+solution mod 0
+
+2-9 = -7
+solution mod 1
+
+93+94 = 187
+solution mod 1
+
+87-87 = 0
+solution mod 1
+
+0-95 = -95
+solution mod 0
+
+5-86 = -81
+solution mod 1
+
+19+60 = 79
+solution mod 0
+
+79+79 = 158
+solution mod 1
+
+58-58 = 0
+solution mod 1
+
+0+38 = 38
+solution mod 0
+
+38-81 = -43
+solution mod 1
+
+57+43 = 100
+solution mod 1
+
+0-24 = -24
+solution mod 0
+
+76-76 = 0
+solution mod 1
+
+0+51 = 51
+solution mod 0
+
+51-81 = -30
+solution mod 1
+
+70-92 = -22
+solution mod 1
+
+78-78 = 0
+solution mod 1
+
+0+40 = 40
+solution mod 0
+
+40-14 = 26
+solution mod 0
+
+26+78 = 104
+solution mod 1
+
+4-970 = -966
+solution mod 10
+
+34-73 = -39
+solution mod 1
+
+61+76 = 137
+solution mod 1
+
+37-37 = 0
+solution mod 1
+
+0-87 = -87
+solution mod 0
+
+13-47 = -34
+solution mod 1
+
+66+61 = 127
+solution mod 1
+
+27-27 = 0
+solution mod 1
+
+0-41 = -41
+solution mod 0
+
+59+73 = 132
+solution mod 1
+
+32-26 = 6
+solution mod 0
+
+6-6 = 0
+solution mod 1
+
+0+30 = 30
+solution mod 0
+
+30+70 = 100
+solution mod 1
+
+0-97 = -97
+solution mod 0
+
+3+712 = 715
+solution mod 7
+
+15+19 = 34
+solution mod 0
+
+34-42 = -8
+solution mod 1
+
+92-79 = 13
+solution mod 0
+
+13-58 = -45
+solution mod 1
+
+55+76 = 131
+solution mod 1
+
+31+69 = 100
+solution mod 1
+
+0+75 = 75
+solution mod 0
+
+75-75 = 0
+solution mod 1
+
+0+11 = 11
+solution mod 0
+
+11+53 = 64
+solution mod 0
+
+64-44 = 20
+solution mod 0
+
+20-21 = -1
+solution mod 1
+
+99-99 = 0
+solution mod 1
+
+0-38 = -38
+solution mod 0
+
+62+93 = 155
+solution mod 1
+
+55+245 = 300
+solution mod 3
+
+0+53 = 53
+solution mod 0
+
+53-47 = 6
+solution mod 0
+
+6-12 = -6
+solution mod 1
+
+94-194 = -100
+solution mod 1
+
+0-77 = -77
+solution mod 0
+
+23-99 = -76
+solution mod 1
+
+24+21 = 45
+solution mod 0
+
+45-45 = 0
+solution mod 1
+
+0+249 = 249
+solution mod 2
+
+49+56 = 105
+solution mod 1
+
+5+72 = 77
+solution mod 0
+
+77+23 = 100
+solution mod 1
+
+0+706 = 706
+solution mod 7
+
+6-6 = 0
+solution mod 1
+
+0-9 = -9
+solution mod 0
+
+91-60 = 31
+solution mod 0
+
+31-61 = -30
+solution mod 1
+
+70+8 = 78
+solution mod 0
+
+78-578 = -500
+solution mod 6
+
+0+509 = 509
+solution mod 5
+
+9+208 = 217
+solution mod 2
+
+17-14 = 3
+solution mod 0
+
+3-1 = 2
+solution mod 0
+
+2-2 = 0
+solution mod 1
+
+0-18 = -18
+solution mod 0
+
+82-195 = -113
+solution mod 2
+
+87+163 = 250
+solution mod 2
+
+50+507 = 557
+solution mod 5
+
+57-57 = 0
+solution mod 1
+
+0+23 = 23
+solution mod 0
+
+23-423 = -400
+solution mod 5
+
+0+11 = 11
+solution mod 0
+
+11+89 = 100
+solution mod 1
+
+0-120 = -120
+solution mod 1
+
+80-135 = -55
+solution mod 1
+
+45+67 = 112
+solution mod 1
+
+12-58 = -46
+solution mod 1
+
+54+46 = 100
+solution mod 1
+
+0+24 = 24
+solution mod 0
+
+24-40 = -16
+solution mod 1
+
+84+31 = 115
+solution mod 1
+
+15+35 = 50
+solution mod 0
+
+50+45 = 95
+solution mod 0
+
+95+84 = 179
+solution mod 1
+
+79+96 = 175
+solution mod 1
+
+75+625 = 700
+solution mod 7
+
+0+71 = 71
+solution mod 0
+
+71+129 = 200
+solution mod 2
+
+0-80 = -80
+solution mod 0
+
+20-325 = -305
+solution mod 4
+
+95+76 = 171
+solution mod 1
+
+71-42 = 29
+solution mod 0
+
+29+71 = 100
+solution mod 1
+
+0-40 = -40
+solution mod 0
+
+60+89 = 149
+solution mod 1
+
+49-37 = 12
+solution mod 0
+
+12+7 = 19
+solution mod 0
+
+19+84 = 103
+solution mod 1
+
+3+54 = 57
+solution mod 0
+
+57+43 = 100
+solution mod 1
+
+0-32 = -32
+solution mod 0
+
+68-57 = 11
+solution mod 0
+
+11-85 = -74
+solution mod 1
+
+26-26 = 0
+solution mod 1
+
+0-50 = -50
+solution mod 0
+
+50+50 = 100
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31-16 = 15
+solution mod 0
+
+15+319 = 334
+solution mod 3
+
+34-56 = -22
+solution mod 1
+
+78-591 = -513
+solution mod 6
+
+87-84 = 3
+solution mod 0
+
+3-186 = -183
+solution mod 2
+
+17+811 = 828
+solution mod 8
+
+28+715 = 743
+solution mod 7
+
+43+8 = 51
+solution mod 0
+
+51-18 = 33
+solution mod 0
+
+33-33 = 0
+solution mod 1
+
+0-62 = -62
+solution mod 0
+
+38-38 = 0
+solution mod 1
+
+0-58 = -58
+solution mod 0
+
+42-687 = -645
+solution mod 7
+
+55-816 = -761
+solution mod 8
+
+39-39 = 0
+solution mod 1
+
+0+152 = 152
+solution mod 1
+
+52-489 = -437
+solution mod 5
+
+63-763 = -700
+solution mod 8
+
+0+71 = 71
+solution mod 0
+
+71+14 = 85
+solution mod 0
+
+85-8 = 77
+solution mod 0
+
+77-4 = 73
+solution mod 0
+
+73+731 = 804
+solution mod 8
+
+4+14 = 18
+solution mod 0
+
+18-18 = 0
+solution mod 1
+
+0-16 = -16
+solution mod 0
+
+84-95 = -11
+solution mod 1
+
+89+11 = 100
+solution mod 1
+
+0+14 = 14
+solution mod 0
+
+14+86 = 100
+solution mod 1
+
+0+89 = 89
+solution mod 0
+
+89-89 = 0
+solution mod 1
+
+0-20 = -20
+solution mod 0
+
+80+26 = 106
+solution mod 1
+
+6+94 = 100
+solution mod 1
+
+0+15 = 15
+solution mod 0
+
+15+85 = 100
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7+58 = 65
+solution mod 0
+
+65+35 = 100
+solution mod 1
+
+0+39 = 39
+solution mod 0
+
+39+927 = 966
+solution mod 9
+
+66-765 = -699
+solution mod 7
+
+1-1 = 0
+solution mod 1
+
+0+44 = 44
+solution mod 0
+
+44+98 = 142
+solution mod 1
+
+42+46 = 88
+solution mod 0
+
+88+4 = 92
+solution mod 0
+
+92+8 = 100
+solution mod 1
+
+0-22 = -22
+solution mod 0
+
+78-78 = 0
+solution mod 1
+
+0+16 = 16
+solution mod 0
+
+16-78 = -62
+solution mod 1
+
+38-87 = -49
+solution mod 1
+
+51+83 = 134
+solution mod 1
+
+34-91 = -57
+solution mod 1
+
+43+69 = 112
+solution mod 1
+
+12-23 = -11
+solution mod 1
+
+89-389 = -300
+solution mod 4
+
+0+70 = 70
+solution mod 0
+
+70+230 = 300
+solution mod 3
+
+0-71 = -71
+solution mod 0
+
+29-74 = -45
+solution mod 1
+
+55-55 = 0
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28-562 = -534
+solution mod 6
+
+66+97 = 163
+solution mod 1
+
+63+69 = 132
+solution mod 1
+
+32+68 = 100
+solution mod 1
+
+0+77 = 77
+solution mod 0
+
+77+93 = 170
+solution mod 1
+
+70-85 = -15
+solution mod 1
+
+85+52 = 137
+solution mod 1
+
+37-78 = -41
+solution mod 1
+
+59-59 = 0
+solution mod 1
+
+0+93 = 93
+solution mod 0
+
+93+37 = 130
+solution mod 1
+
+30+61 = 91
+solution mod 0
+
+91-39 = 52
+solution mod 0
+
+52-82 = -30
+solution mod 1
+
+70-170 = -100
+solution mod 1
+
+0+728 = 728
+solution mod 7
+
+28-84 = -56
+solution mod 1
+
+44-241 = -197
+solution mod 2
+
+3+79 = 82
+solution mod 0
+
+82+18 = 100
+solution mod 1
+
+0+83 = 83
+solution mod 0
+
+83+864 = 947
+solution mod 9
+
+47-835 = -788
+solution mod 8
+
+12-10 = 2
+solution mod 0
+
+2+41 = 43
+solution mod 0
+
+43-34 = 9
+solution mod 0
+
+9+91 = 100
+solution mod 1
+
+0-55 = -55
+solution mod 0
+
+45-746 = -701
+solution mod 8
+
+99-98 = 1
+solution mod 0
+
+1+641 = 642
+solution mod 6
+
+42-87 = -45
+solution mod 1
+
+55+45 = 100
+solution mod 1
+
+0+304 = 304
+solution mod 3
+
+4-1 = 3
+solution mod 0
+
+3-15 = -12
+solution mod 1
+
+88+12 = 100
+solution mod 1
+
+0-372 = -372
+solution mod 3
+
+28-97 = -69
+solution mod 1
+
+31-65 = -34
+solution mod 1
+
+66-66 = 0
+solution mod 1
+
+0+90 = 90
+solution mod 0
+
+90+935 = 1025
+solution mod 10
+
+25+81 = 106
+solution mod 1
+
+6+36 = 42
+solution mod 0
+
+42-42 = 0
+solution mod 1
+
+0+324 = 324
+solution mod 3
+
+24-32 = -8
+solution mod 1
+
+92+13 = 105
+solution mod 1
+
+5-5 = 0
+solution mod 1
+
+0-7 = -7
+solution mod 0
+
+93-47 = 46
+solution mod 0
+
+46-868 = -822
+solution mod 9
+
+78-52 = 26
+solution mod 0
+
+26-26 = 0
+solution mod 1
+
+0-99 = -99
+solution mod 0
+
+1-1 = 0
+solution mod 1
+
+0+555 = 555
+solution mod 5
+
+55+45 = 100
+solution mod 1
+
+0-72 = -72
+solution mod 0
+
+28+631 = 659
+solution mod 6
+
+59-459 = -400
+solution mod 5
+
+0-99 = -99
+solution mod 0
+
+1+14 = 15
+solution mod 0
+
+15+85 = 100
+solution mod 1
+
+0+82 = 82
+solution mod 0
+
+82-482 = -400
+solution mod 5
+
+0-93 = -93
+solution mod 0
+
+7+92 = 99
+solution mod 0
+
+99+1 = 100
+solution mod 1
+
+0-874 = -874
+solution mod 8
+
+26-72 = -46
+solution mod 1
+
+54+484 = 538
+solution mod 5
+
+38-57 = -19
+solution mod 1
+
+81-946 = -865
+solution mod 9
+
+35-535 = -500
+solution mod 6
+
+0-79 = -79
+solution mod 0
+
+21+24 = 45
+solution mod 0
+
+45-778 = -733
+solution mod 8
+
+67-930 = -863
+solution mod 9
+
+37+29 = 66
+solution mod 0
+
+66+619 = 685
+solution mod 6
+
+85+515 = 600
+solution mod 6
+
+0+663 = 663
+solution mod 6
+
+63-94 = -31
+solution mod 1
+
+69-69 = 0
+solution mod 1
+
+0-34 = -34
+solution mod 0
+
+66+34 = 100
+solution mod 1
+
+0-78 = -78
+solution mod 0
+
+22+4 = 26
+solution mod 0
+
+26+74 = 100
+solution mod 1
+
+0+976 = 976
+solution mod 9
+
+76+44 = 120
+solution mod 1
+
+20-78 = -58
+solution mod 1
+
+42+58 = 100
+solution mod 1
+
+0-87 = -87
+solution mod 0
+
+13-82 = -69
+solution mod 1
+
+31-31 = 0
+solution mod 1
+
+0-468 = -468
+solution mod 4
+
+32-32 = 0
+solution mod 1
+
+0-14 = -14
+solution mod 0
+
+86+61 = 147
+solution mod 1
+
+47+11 = 58
+solution mod 0
+
+58-74 = -16
+solution mod 1
+
+84+116 = 200
+solution mod 2
+
+0-2 = -2
+solution mod 0
+
+98-98 = 0
+solution mod 1
+
+0-70 = -70
+solution mod 0
+
+30+84 = 114
+solution mod 1
+
+14-14 = 0
+solution mod 1
+
+0-99 = -99
+solution mod 0
+
+1+99 = 100
+solution mod 1
+
+0-498 = -498
+solution mod 4
+
+2+32 = 34
+solution mod 0
+
+34-14 = 20
+solution mod 0
+
+20+80 = 100
+solution mod 1
+
+0+34 = 34
+solution mod 0
+
+34-63 = -29
+solution mod 1
+
+71-71 = 0
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94-52 = 42
+solution mod 0
+
+42+10 = 52
+solution mod 0
+
+52-95 = -43
+solution mod 1
+
+57-970 = -913
+solution mod 10
+
+87-82 = 5
+solution mod 0
+
+5+63 = 68
+solution mod 0
+
+68-83 = -15
+solution mod 1
+
+85+97 = 182
+solution mod 1
+
+82-717 = -635
+solution mod 7
+
+65+99 = 164
+solution mod 1
+
+64-64 = 0
+solution mod 1
+
+0-69 = -69
+solution mod 0
+
+31+588 = 619
+solution mod 6
+
+19-529 = -510
+solution mod 6
+
+90-490 = -400
+solution mod 5
+
+0-7 = -7
+solution mod 0
+
+93-93 = 0
+solution mod 1
+
+0-85 = -85
+solution mod 0
+
+15-376 = -361
+solution mod 4
+
+39+93 = 132
+solution mod 1
+
+32-596 = -564
+solution mod 6
+
+36+26 = 62
+solution mod 0
+
+62-86 = -24
+solution mod 1
+
+76-76 = 0
+solution mod 1
+
+0-15 = -15
+solution mod 0
+
+85-85 = 0
+solution mod 1
+
+0-11 = -11
+solution mod 0
+
+89+26 = 115
+solution mod 1
+
+15-19 = -4
+solution mod 1
+
+96+4 = 100
+solution mod 1
+
+0+75 = 75
+solution mod 0
+
+75-29 = 46
+solution mod 0
+
+46-36 = 10
+solution mod 0
+
+10-40 = -30
+solution mod 1
+
+70+99 = 169
+solution mod 1
+
+69-20 = 49
+solution mod 0
+
+49+72 = 121
+solution mod 1
+
+21-21 = 0
+solution mod 1
+
+0+96 = 96
+solution mod 0
+
+96+33 = 129
+solution mod 1
+
+29+71 = 100
+solution mod 1
+
+0-81 = -81
+solution mod 0
+
+19+621 = 640
+solution mod 6
+
+40-40 = 0
+solution mod 1
+
+0-120 = -120
+solution mod 1
+
+80-826 = -746
+solution mod 8
+
+54-54 = 0
+solution mod 1
+
+0+29 = 29
+solution mod 0
+
+29-829 = -800
+solution mod 9
+
+0+71 = 71
+solution mod 0
+
+71-48 = 23
+solution mod 0
+
+23-35 = -12
+solution mod 1
+
+88-58 = 30
+solution mod 0
+
+30-21 = 9
+solution mod 0
+
+9-9 = 0
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61+39 = 100
+solution mod 1
+
+0+746 = 746
+solution mod 7
+
+46-25 = 21
+solution mod 0
+
+21+42 = 63
+solution mod 0
+
+63+28 = 91
+solution mod 0
+
+91+8 = 99
+solution mod 0
+
+99+287 = 386
+solution mod 3
+
+86-869 = -783
+solution mod 8
+
+17-359 = -342
+solution mod 4
+
+58-46 = 12
+solution mod 0
+
+12-346 = -334
+solution mod 4
+
+66-10 = 56
+solution mod 0
+
+56+78 = 134
+solution mod 1
+
+34-34 = 0
+solution mod 1
+
+0-57 = -57
+solution mod 0
+
+43-90 = -47
+solution mod 1
+
+53+20 = 73
+solution mod 0
+
+73+27 = 100
+solution mod 1
+
+0-550 = -550
+solution mod 5
+
+50-78 = -28
+solution mod 1
+
+72-72 = 0
+solution mod 1
+
+0+91 = 91
+solution mod 0
+
+91+30 = 121
+solution mod 1
+
+21-21 = 0
+solution mod 1
+
+0+48 = 48
+solution mod 0
+
+48-48 = 0
+solution mod 1
+
+0-33 = -33
+solution mod 0
+
+67-77 = -10
+solution mod 1
+
+90+56 = 146
+solution mod 1
+
+46-459 = -413
+solution mod 5
+
+87-81 = 6
+solution mod 0
+
+6+39 = 45
+solution mod 0
+
+45+55 = 100
+solution mod 1
+
+0-82 = -82
+solution mod 0
+
+18+65 = 83
+solution mod 0
+
+83+17 = 100
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7-7 = 0
+solution mod 1
+
+0-6 = -6
+solution mod 0
+
+94-21 = 73
+solution mod 0
+
+73+487 = 560
+solution mod 5
+
+60-60 = 0
+solution mod 1
+
+0+90 = 90
+solution mod 0
+
+90+910 = 1000
+solution mod 10
+
+0+33 = 33
+solution mod 0
+
+33-57 = -24
+solution mod 1
+
+76-30 = 46
+solution mod 0
+
+46-746 = -700
+solution mod 8
+
+0-98 = -98
+solution mod 0
+
+2+98 = 100
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7+45 = 52
+solution mod 0
+
+52+67 = 119
+solution mod 1
+
+19+81 = 100
+solution mod 1
+
+0+49 = 49
+solution mod 0
+
+49-83 = -34
+solution mod 1
+
+66-17 = 49
+solution mod 0
+
+49-89 = -40
+solution mod 1
+
+60+68 = 128
+solution mod 1
+
+28+26 = 54
+solution mod 0
+
+54-54 = 0
+solution mod 1
+
+0-53 = -53
+solution mod 0
+
+47+16 = 63
+solution mod 0
+
+63-4 = 59
+solution mod 0
+
+59-59 = 0
+solution mod 1
+
+0-93 = -93
+solution mod 0
+
+7-7 = 0
+solution mod 1
+
+0+17 = 17
+solution mod 0
+
+17+49 = 66
+solution mod 0
+
+66+62 = 128
+solution mod 1
+
+28+72 = 100
+solution mod 1
+
+0+61 = 61
+solution mod 0
+
+61+52 = 113
+solution mod 1
+
+13+87 = 100
+solution mod 1
+
+0+18 = 18
+solution mod 0
+
+18-32 = -14
+solution mod 1
+
+86-31 = 55
+solution mod 0
+
+55-527 = -472
+solution mod 5
+
+28+67 = 95
+solution mod 0
+
+95-22 = 73
+solution mod 0
+
+73-473 = -400
+solution mod 5
+
+0-979 = -979
+solution mod 9
+
+21+65 = 86
+solution mod 0
+
+86+14 = 100
+solution mod 1
+
+0-82 = -82
+solution mod 0
+
+18-95 = -77
+solution mod 1
+
+23+12 = 35
+solution mod 0
+
+35+365 = 400
+solution mod 4
+
+0-46 = -46
+solution mod 0
+
+54-54 = 0
+solution mod 1
+
+0-943 = -943
+solution mod 9
+
+57-57 = 0
+solution mod 1
+
+0-95 = -95
+solution mod 0
+
+5-99 = -94
+solution mod 1
+
+6+94 = 100
+solution mod 1
+
+0+57 = 57
+solution mod 0
+
+57-29 = 28
+solution mod 0
+
+28-28 = 0
+solution mod 1
+
+0-90 = -90
+solution mod 0
+
+10+90 = 100
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95-595 = -500
+solution mod 6
+
+0-8 = -8
+solution mod 0
+
+92-592 = -500
+solution mod 6
+
+0-4 = -4
+solution mod 0
+
+96-2 = 94
+solution mod 0
+
+94+61 = 155
+solution mod 1
+
+55-55 = 0
+solution mod 1
+
+0-12 = -12
+solution mod 0
+
+88+51 = 139
+solution mod 1
+
+39+20 = 59
+solution mod 0
+
+59+41 = 100
+solution mod 1
+
+0-65 = -65
+solution mod 0
+
+35-45 = -10
+solution mod 1
+
+90+841 = 931
+solution mod 9
+
+31+18 = 49
+solution mod 0
+
+49+51 = 100
+solution mod 1
+
+0-40 = -40
+solution mod 0
+
+60-51 = 9
+solution mod 0
+
+9-302 = -293
+solution mod 3
+
+7+81 = 88
+solution mod 0
+
+88+11 = 99
+solution mod 0
+
+99-77 = 22
+solution mod 0
+
+22-48 = -26
+solution mod 1
+
+74-8 = 66
+solution mod 0
+
+66-75 = -9
+solution mod 1
+
+91-91 = 0
+solution mod 1
+
+0-51 = -51
+solution mod 0
+
+49+188 = 237
+solution mod 2
+
+37-79 = -42
+solution mod 1
+
+58-2 = 56
+solution mod 0
+
+56+48 = 104
+solution mod 1
+
+4+96 = 100
+solution mod 1
+
+0+83 = 83
+solution mod 0
+
+83-83 = 0
+solution mod 1
+
+0+77 = 77
+solution mod 0
+
+77+39 = 116
+solution mod 1
+
+16+33 = 49
+solution mod 0
+
+49+705 = 754
+solution mod 7
+
+54-97 = -43
+solution mod 1
+
+57+43 = 100
+solution mod 1
+
+0-38 = -38
+solution mod 0
+
+62-897 = -835
+solution mod 9
+
+65-53 = 12
+solution mod 0
+
+12+916 = 928
+solution mod 9
+
+28-36 = -8
+solution mod 1
+
+92+72 = 164
+solution mod 1
+
+64-42 = 22
+solution mod 0
+
+22+51 = 73
+solution mod 0
+
+73+86 = 159
+solution mod 1
+
+59+43 = 102
+solution mod 1
+
+2-2 = 0
+solution mod 1
+
+0-52 = -52
+solution mod 0
+
+48-39 = 9
+solution mod 0
+
+9+10 = 19
+solution mod 0
+
+19+10 = 29
+solution mod 0
+
+29+48 = 77
+solution mod 0
+
+77-42 = 35
+solution mod 0
+
+35+76 = 111
+solution mod 1
+
+11-76 = -65
+solution mod 1
+
+35-59 = -24
+solution mod 1
+
+76+24 = 100
+solution mod 1
+
+0-49 = -49
+solution mod 0
+
+51+49 = 100
+solution mod 1
+
+0+36 = 36
+solution mod 0
+
+36-82 = -46
+solution mod 1
+
+54-72 = -18
+solution mod 1
+
+82-82 = 0
+solution mod 1
+
+0+95 = 95
+solution mod 0
+
+95-95 = 0
+solution mod 1
+
+0-30 = -30
+solution mod 0
+
+70-82 = -12
+solution mod 1
+
+88-12 = 76
+solution mod 0
+
+76+39 = 115
+solution mod 1
+
+15+16 = 31
+solution mod 0
+
+31-18 = 13
+solution mod 0
+
+13-89 = -76
+solution mod 1
+
+24-24 = 0
+solution mod 1
+
+0+31 = 31
+solution mod 0
+
+31+4 = 35
+solution mod 0
+
+35+51 = 86
+solution mod 0
+
+86+45 = 131
+solution mod 1
+
+31-20 = 11
+solution mod 0
+
+11-72 = -61
+solution mod 1
+
+39+52 = 91
+solution mod 0
+
+91-91 = 0
+solution mod 1
+
+0-24 = -24
+solution mod 0
+
+76-54 = 22
+solution mod 0
+
+22+78 = 100
+solution mod 1
+
+0+63 = 63
+solution mod 0
+
+63+19 = 82
+solution mod 0
+
+82+13 = 95
+solution mod 0
+
+95+5 = 100
+solution mod 1
+
+0-80 = -80
+solution mod 0
+
+20+13 = 33
+solution mod 0
+
+33+49 = 82
+solution mod 0
+
+82-13 = 69
+solution mod 0
+
+69-10 = 59
+solution mod 0
+
+59+21 = 80
+solution mod 0
+
+80-35 = 45
+solution mod 0
+
+45-38 = 7
+solution mod 0
+
+7-24 = -17
+solution mod 1
+
+83-26 = 57
+solution mod 0
+
+57+2 = 59
+solution mod 0
+
+59-39 = 20
+solution mod 0
+
+20+39 = 59
+solution mod 0
+
+59+2 = 61
+solution mod 0
+
+61+20 = 81
+solution mod 0
+
+81-12 = 69
+solution mod 0
+
+69-7 = 62
+solution mod 0
+
+62-9 = 53
+solution mod 0
+
+53-47 = 6
+solution mod 0
+
+6+39 = 45
+solution mod 0
+
+45-34 = 11
+solution mod 0
+
+11+17 = 28
+solution mod 0
+
+28+31 = 59
+solution mod 0
+
+59+16 = 75
+solution mod 0
+
+75+9 = 84
+solution mod 0
+
+84-10 = 74
+solution mod 0
+
+74-4 = 70
+solution mod 0
+
+70-39 = 31
+solution mod 0
+
+31-8 = 23
+solution mod 0
+
+23-21 = 2
+solution mod 0
+
+2-10 = -8
+solution mod 1
+
+92-48 = 44
+solution mod 0
+
+44+13 = 57
+solution mod 0
+
+57-41 = 16
+solution mod 0
+
+16-33 = -17
+solution mod 1
+
+83-32 = 51
+solution mod 0
+
+51-20 = 31
+solution mod 0
+
+31+45 = 76
+solution mod 0
+
+76+14 = 90
+solution mod 0
+
+90-2 = 88
+solution mod 0
+
+88+45 = 133
+solution mod 1
+
+33-8 = 25
+solution mod 0
+
+25-8 = 17
+solution mod 0
+
+17+37 = 54
+solution mod 0
+
+54+29 = 83
+solution mod 0
+
+83-45 = 38
+solution mod 0
+
+38-29 = 9
+solution mod 0
+
+9+14 = 23
+solution mod 0
+
+23-42 = -19
+solution mod 1
+
+81+29 = 110
+solution mod 1
+
+10-45 = -35
+solution mod 1
+
+65-34 = 31
+solution mod 0
+
+31+14 = 45
+solution mod 0
+
+6125
