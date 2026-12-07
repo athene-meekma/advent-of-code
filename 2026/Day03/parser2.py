@@ -1,3 +1,5 @@
+import math
+
 #fn = 'example.txt'
 fn = 'input.txt'
 
@@ -21,9 +23,12 @@ for row in range(size):
                 right = col + step
                 down = row + step
 
-                # Right down
-                if isTree(down, right) and isTree(down, col) and isTree(row, right):
-                    print('Tree right down!', (row, col))
-                    cornered += 1
+                for tilt in range(0, size):
+                    rightPoint = (row + tilt, right)
+                    downPoint = (down, col - tilt)
+                    diagPoint = (down + tilt, right - tilt)
+
+                    if isTree(*diagPoint) and isTree(*downPoint) and isTree(*rightPoint):
+                        cornered += 1
 
 print(cornered)
