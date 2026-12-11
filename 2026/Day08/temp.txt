@@ -1,0 +1,9 @@
+Seed: jshtfdmc
+Password start: 100000000001345
+Password length: 16
+
+Required N: 14142137
+Total length: 100000012392324
+Offset is: 12390979
+End N: 14142136
+Password: htfshjcfdfshjcmd
