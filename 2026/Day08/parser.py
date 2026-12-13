@@ -1,10 +1,6 @@
 fn = 'example.txt'
 fn = 'input.txt'
 
-seed = ''
-passStart = 0
-passLength = 0
-
 with open(fn, 'r') as f:
     for line in f:
         parts = line.strip().split(': ')
@@ -16,27 +12,34 @@ with open(fn, 'r') as f:
             case 'Password length':
                 passLength = int(parts[1])
 
-print('Seed:', seed)
-print('Password start:', passStart)
-print('Password length:', passLength)
+passStart = passStart
 
-newSeed = seed
-
-def appendChars(seed, n):
+def getNewChars(seed, n):
     start = n - 1
     end = n + start
-    # Get chars from start to end, then reverse them
-    newChars = seed[start:end][::-1]
-    print('newChars:', newChars)
+    # Get n chars from offset n reversed
+    return seed[start:end][::-1]
 
-    return seed + newChars
+# Required N is the N we need to have a seed containing password
+requiredN = 0
+total = len(seed)
+while total < (passStart + passLength - 1):
+    requiredN += 1
+    total += requiredN
 
-n = 1
-while len(newSeed) < (passStart + passLength):
-    newSeed = appendChars(newSeed, n)
-    print('newSeed:', newSeed)
-    print('N:', n)
+print('Required N:', requiredN)
+print('Total seed length:', total)
+
+n = 0
+# Need a seed length of N offset + N length to produce the end of seed
+while len(seed) < (requiredN * 2):
     n += 1
+    seed += getNewChars(seed, n)
 
-passStart = passStart - 1
-print('Password:', newSeed[passStart:passStart+passLength])
+endSeed = ''
+while len(endSeed) < (total - passStart + 1):
+    endSeed = getNewChars(seed, requiredN) + endSeed
+    requiredN -= 1
+
+start = len(endSeed) - (total - passStart + 1)
+print('Password:', endSeed[start:start+passLength])
